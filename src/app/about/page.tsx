@@ -1,5 +1,5 @@
 import { CTA } from "@/components/CTA";
-import { CheckCircle, Globe, Users, Award, Briefcase, Heart, Target, Lightbulb } from "lucide-react";
+import { Globe, Users, Award, Briefcase, Heart, Target, Lightbulb } from "lucide-react";
 
 export const metadata = {
   title: "About Paralete.com | Global Paralegal Recruitment & Training Leader",
@@ -136,11 +136,11 @@ export default function About() {
               </h2>
               <div className="space-y-4 text-navy-700">
                 <p>
-                  Founded by UK lawyer <strong>Gurvir Birang</strong> with 25+ years' legal experience, 
+                  Founded by UK lawyer <strong>Gurvir Birang</strong> with 25+ years&apos; legal experience, 
                   Paralete.com understands first-hand how AI and globalization are reshaping legal services.
                 </p>
                 <p>
-                  Gurvir's vision combines deep legal expertise with cutting-edge technology, creating 
+                  Gurvir&apos;s vision combines deep legal expertise with cutting-edge technology, creating 
                   a recruitment platform that prepares paralegals for the future of law.
                 </p>
                 <p>
@@ -231,7 +231,7 @@ export default function About() {
             Ready to Join the Future of Legal Recruitment?
           </h2>
           <p className="text-xl text-navy-700 mb-8">
-            Whether you're a firm looking for AI-certified talent or a paralegal ready to advance your career, 
+            Whether you&apos;re a firm looking for AI-certified talent or a paralegal ready to advance your career, 
             Paralete is here to help you succeed.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">

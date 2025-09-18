@@ -1,5 +1,5 @@
 import { CTA } from "@/components/CTA";
-import { CheckCircle, Users, Globe, DollarSign, Clock, ArrowRight } from "lucide-react";
+import { CheckCircle, Users, Globe, DollarSign } from "lucide-react";
 
 export const metadata = {
   title: "Hire AI-Certified Paralegals | Global Legal Recruitment | Paralete.com",
@@ -192,7 +192,7 @@ export default function Employers() {
               <p className="text-navy-700">
                 Yes, we offer corporate sponsorship programs where firms can sponsor promising candidates 
                 through our Academy training. This creates a pipeline of future-ready talent specifically 
-                trained for your firm's needs and culture.
+                trained for your firm&apos;s needs and culture.
               </p>
             </div>
           </div>

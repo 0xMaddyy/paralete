@@ -98,10 +98,10 @@ export default function Contact() {
                     className="w-full px-4 py-3 border border-navy-300 rounded-md focus:ring-electric-500 focus:border-electric-500 text-navy-900"
                   >
                     <option value="">Select an option</option>
-                    <option value="employer">I'm an employer looking to hire</option>
-                    <option value="paralegal">I'm a paralegal seeking opportunities</option>
-                    <option value="academy">I'm interested in Paralete Academy</option>
-                    <option value="partnership">I'm interested in partnership opportunities</option>
+                    <option value="employer">I&apos;m an employer looking to hire</option>
+                    <option value="paralegal">I&apos;m a paralegal seeking opportunities</option>
+                    <option value="academy">I&apos;m interested in Paralete Academy</option>
+                    <option value="partnership">I&apos;m interested in partnership opportunities</option>
                     <option value="other">Other</option>
                   </select>
                 </div>
@@ -141,7 +141,7 @@ export default function Contact() {
                       Email Us
                     </h3>
                     <p className="text-navy-700 mb-1">info@paralete.com</p>
-                    <p className="text-navy-600 text-sm">We'll respond within 24 hours</p>
+                    <p className="text-navy-600 text-sm">We&apos;ll respond within 24 hours</p>
                   </div>
                 </div>
 

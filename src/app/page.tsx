@@ -1,5 +1,5 @@
 import { CTA } from "@/components/CTA";
-import { CheckCircle, Globe, Shield, Zap, Users, Award } from "lucide-react";
+import { CheckCircle, Globe, Shield, Zap, Award } from "lucide-react";
 
 export default function Home() {
   return (

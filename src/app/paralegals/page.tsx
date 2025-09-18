@@ -1,5 +1,5 @@
 import { CTA } from "@/components/CTA";
-import { CheckCircle, Globe, Zap, Users, Award, ArrowRight, Clock, BookOpen, Briefcase } from "lucide-react";
+import { Globe, Zap, Users, Award, BookOpen, Briefcase } from "lucide-react";
 
 export const metadata = {
   title: "Paralegal Careers | AI Training & Global Legal Jobs | Paralete.com",
@@ -18,7 +18,7 @@ export default function Paralegals() {
               <span className="text-electric-600"> Paralete</span>
             </h1>
             <p className="text-xl text-navy-700 mb-8 max-w-4xl mx-auto leading-relaxed">
-              Paralete.com helps ambitious paralegals become tomorrow's leaders. We provide training, 
+              Paralete.com helps ambitious paralegals become tomorrow&apos;s leaders. We provide training, 
               career coaching, and exclusive placements with international firms.
             </p>
             <CTA href="#contact" variant="primary" size="lg" showArrow>
@@ -174,9 +174,9 @@ export default function Paralegals() {
                 <Users className="w-8 h-8 text-electric-600" />
               </div>
               <blockquote className="text-xl text-navy-700 italic mb-4">
-                "Paralete helped me secure a role in Dubai within 6 weeks of certification. 
+                &ldquo;Paralete helped me secure a role in Dubai within 6 weeks of certification. 
                 The AI training was game-changing, and the career coaching prepared me perfectly 
-                for international opportunities."
+                for international opportunities.&rdquo;
               </blockquote>
               <cite className="text-navy-600 font-medium">
                 — Aisha M., Academy Graduate

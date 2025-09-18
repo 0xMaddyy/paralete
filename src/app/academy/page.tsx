@@ -1,5 +1,5 @@
 import { CTA } from "@/components/CTA";
-import { CheckCircle, Globe, Zap, Users, Award, Clock, BookOpen, Briefcase, Network } from "lucide-react";
+import { CheckCircle, Globe, Zap, Users, Award, Clock, Briefcase, Network } from "lucide-react";
 
 export const metadata = {
   title: "Paralete Academy | AI Legal Training & Global Certification",
