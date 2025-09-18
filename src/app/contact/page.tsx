@@ -1,0 +1,218 @@
+import { CTA } from "@/components/CTA";
+import { Mail, Phone, MapPin, Clock } from "lucide-react";
+
+export const metadata = {
+  title: "Contact Paralete | Get in Touch for Legal Recruitment & Training",
+  description: "Contact Paralete for AI-certified paralegal recruitment, training programs, and career opportunities. Get in touch with our global team.",
+};
+
+export default function Contact() {
+  return (
+    <div className="bg-white">
+      {/* Hero Section */}
+      <section className="relative bg-gradient-to-br from-navy-50 to-white py-20 lg:py-32">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center">
+            <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl font-bold text-navy-900 mb-6 leading-tight">
+              Get in 
+              <span className="text-electric-600"> Touch</span>
+            </h1>
+            <p className="text-xl text-navy-700 mb-8 max-w-4xl mx-auto leading-relaxed">
+              Ready to transform your legal team or advance your paralegal career? 
+              Contact our global team for personalized assistance and expert guidance.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Contact Information */}
+      <section className="py-20 bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
+            {/* Contact Form */}
+            <div>
+              <h2 className="font-serif text-3xl font-bold text-navy-900 mb-6">
+                Send us a Message
+              </h2>
+              <form className="space-y-6">
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                  <div>
+                    <label htmlFor="firstName" className="block text-sm font-medium text-navy-700 mb-2">
+                      First Name
+                    </label>
+                    <input
+                      type="text"
+                      id="firstName"
+                      name="firstName"
+                      className="w-full px-4 py-3 border border-navy-300 rounded-md focus:ring-electric-500 focus:border-electric-500"
+                      placeholder="Your first name"
+                    />
+                  </div>
+                  <div>
+                    <label htmlFor="lastName" className="block text-sm font-medium text-navy-700 mb-2">
+                      Last Name
+                    </label>
+                    <input
+                      type="text"
+                      id="lastName"
+                      name="lastName"
+                      className="w-full px-4 py-3 border border-navy-300 rounded-md focus:ring-electric-500 focus:border-electric-500"
+                      placeholder="Your last name"
+                    />
+                  </div>
+                </div>
+                
+                <div>
+                  <label htmlFor="email" className="block text-sm font-medium text-navy-700 mb-2">
+                    Email Address
+                  </label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    className="w-full px-4 py-3 border border-navy-300 rounded-md focus:ring-electric-500 focus:border-electric-500"
+                    placeholder="your.email@example.com"
+                  />
+                </div>
+                
+                <div>
+                  <label htmlFor="company" className="block text-sm font-medium text-navy-700 mb-2">
+                    Company/Organization
+                  </label>
+                  <input
+                    type="text"
+                    id="company"
+                    name="company"
+                    className="w-full px-4 py-3 border border-navy-300 rounded-md focus:ring-electric-500 focus:border-electric-500"
+                    placeholder="Your company name"
+                  />
+                </div>
+                
+                <div>
+                  <label htmlFor="inquiry" className="block text-sm font-medium text-navy-700 mb-2">
+                    Type of Inquiry
+                  </label>
+                  <select
+                    id="inquiry"
+                    name="inquiry"
+                    className="w-full px-4 py-3 border border-navy-300 rounded-md focus:ring-electric-500 focus:border-electric-500"
+                  >
+                    <option value="">Select an option</option>
+                    <option value="employer">I'm an employer looking to hire</option>
+                    <option value="paralegal">I'm a paralegal seeking opportunities</option>
+                    <option value="academy">I'm interested in Paralete Academy</option>
+                    <option value="partnership">I'm interested in partnership opportunities</option>
+                    <option value="other">Other</option>
+                  </select>
+                </div>
+                
+                <div>
+                  <label htmlFor="message" className="block text-sm font-medium text-navy-700 mb-2">
+                    Message
+                  </label>
+                  <textarea
+                    id="message"
+                    name="message"
+                    rows={6}
+                    className="w-full px-4 py-3 border border-navy-300 rounded-md focus:ring-electric-500 focus:border-electric-500"
+                    placeholder="Tell us about your needs and how we can help..."
+                  ></textarea>
+                </div>
+                
+                <CTA href="#" variant="primary" size="lg" showArrow>
+                  Send Message
+                </CTA>
+              </form>
+            </div>
+
+            {/* Contact Information */}
+            <div>
+              <h2 className="font-serif text-3xl font-bold text-navy-900 mb-6">
+                Contact Information
+              </h2>
+              
+              <div className="space-y-8">
+                <div className="flex items-start space-x-4">
+                  <div className="w-12 h-12 bg-electric-100 rounded-full flex items-center justify-center flex-shrink-0">
+                    <Mail className="w-6 h-6 text-electric-600" />
+                  </div>
+                  <div>
+                    <h3 className="font-serif text-lg font-semibold text-navy-900 mb-1">
+                      Email Us
+                    </h3>
+                    <p className="text-navy-700 mb-1">info@paralete.com</p>
+                    <p className="text-navy-600 text-sm">We'll respond within 24 hours</p>
+                  </div>
+                </div>
+
+                <div className="flex items-start space-x-4">
+                  <div className="w-12 h-12 bg-electric-100 rounded-full flex items-center justify-center flex-shrink-0">
+                    <Phone className="w-6 h-6 text-electric-600" />
+                  </div>
+                  <div>
+                    <h3 className="font-serif text-lg font-semibold text-navy-900 mb-1">
+                      Call Us
+                    </h3>
+                    <p className="text-navy-700 mb-1">+44 20 7123 4567</p>
+                    <p className="text-navy-600 text-sm">Mon-Fri, 9AM-6PM GMT</p>
+                  </div>
+                </div>
+
+                <div className="flex items-start space-x-4">
+                  <div className="w-12 h-12 bg-electric-100 rounded-full flex items-center justify-center flex-shrink-0">
+                    <MapPin className="w-6 h-6 text-electric-600" />
+                  </div>
+                  <div>
+                    <h3 className="font-serif text-lg font-semibold text-navy-900 mb-1">
+                      Our Offices
+                    </h3>
+                    <div className="text-navy-700 space-y-1">
+                      <p>London, UK</p>
+                      <p>New York, USA</p>
+                      <p>Dubai, UAE</p>
+                      <p>Hong Kong</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div className="flex items-start space-x-4">
+                  <div className="w-12 h-12 bg-electric-100 rounded-full flex items-center justify-center flex-shrink-0">
+                    <Clock className="w-6 h-6 text-electric-600" />
+                  </div>
+                  <div>
+                    <h3 className="font-serif text-lg font-semibold text-navy-900 mb-1">
+                      Business Hours
+                    </h3>
+                    <div className="text-navy-700 space-y-1">
+                      <p>Monday - Friday: 9:00 AM - 6:00 PM</p>
+                      <p>Saturday: 10:00 AM - 4:00 PM</p>
+                      <p>Sunday: Closed</p>
+                    </div>
+                    <p className="text-navy-600 text-sm mt-2">All times in local office timezone</p>
+                  </div>
+                </div>
+              </div>
+
+              <div className="mt-12 p-6 bg-navy-50 rounded-lg">
+                <h3 className="font-serif text-xl font-semibold text-navy-900 mb-3">
+                  Quick Links
+                </h3>
+                <div className="space-y-2">
+                  <CTA href="/employers" variant="outline" size="sm">
+                    For Employers
+                  </CTA>
+                  <CTA href="/paralegals" variant="outline" size="sm">
+                    For Paralegals
+                  </CTA>
+                  <CTA href="/academy" variant="outline" size="sm">
+                    Academy Programs
+                  </CTA>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  );
+}
