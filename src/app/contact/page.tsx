@@ -44,7 +44,7 @@ export default function Contact() {
                       type="text"
                       id="firstName"
                       name="firstName"
-                      className="w-full px-4 py-3 border border-navy-300 rounded-md focus:ring-electric-500 focus:border-electric-500"
+                      className="w-full px-4 py-3 border border-navy-300 rounded-md focus:ring-electric-500 focus:border-electric-500 text-navy-900"
                       placeholder="Your first name"
                     />
                   </div>
@@ -56,7 +56,7 @@ export default function Contact() {
                       type="text"
                       id="lastName"
                       name="lastName"
-                      className="w-full px-4 py-3 border border-navy-300 rounded-md focus:ring-electric-500 focus:border-electric-500"
+                      className="w-full px-4 py-3 border border-navy-300 rounded-md focus:ring-electric-500 focus:border-electric-500 text-navy-900"
                       placeholder="Your last name"
                     />
                   </div>
@@ -70,7 +70,7 @@ export default function Contact() {
                     type="email"
                     id="email"
                     name="email"
-                    className="w-full px-4 py-3 border border-navy-300 rounded-md focus:ring-electric-500 focus:border-electric-500"
+                    className="w-full px-4 py-3 border border-navy-300 rounded-md focus:ring-electric-500 focus:border-electric-500 text-navy-900"
                     placeholder="your.email@example.com"
                   />
                 </div>
@@ -83,7 +83,7 @@ export default function Contact() {
                     type="text"
                     id="company"
                     name="company"
-                    className="w-full px-4 py-3 border border-navy-300 rounded-md focus:ring-electric-500 focus:border-electric-500"
+                    className="w-full px-4 py-3 border border-navy-300 rounded-md focus:ring-electric-500 focus:border-electric-500 text-navy-900"
                     placeholder="Your company name"
                   />
                 </div>
@@ -95,7 +95,7 @@ export default function Contact() {
                   <select
                     id="inquiry"
                     name="inquiry"
-                    className="w-full px-4 py-3 border border-navy-300 rounded-md focus:ring-electric-500 focus:border-electric-500"
+                    className="w-full px-4 py-3 border border-navy-300 rounded-md focus:ring-electric-500 focus:border-electric-500 text-navy-900"
                   >
                     <option value="">Select an option</option>
                     <option value="employer">I'm an employer looking to hire</option>
@@ -114,7 +114,7 @@ export default function Contact() {
                     id="message"
                     name="message"
                     rows={6}
-                    className="w-full px-4 py-3 border border-navy-300 rounded-md focus:ring-electric-500 focus:border-electric-500"
+                    className="w-full px-4 py-3 border border-navy-300 rounded-md focus:ring-electric-500 focus:border-electric-500 text-navy-900"
                     placeholder="Tell us about your needs and how we can help..."
                   ></textarea>
                 </div>
