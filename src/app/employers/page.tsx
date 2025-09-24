@@ -38,58 +38,58 @@ export default function Employers() {
 						</h2>
 					</div>
 					
-					<div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-						<MotionItem>
-							<div className="text-center p-6 rounded-lg bg-navy-50 hover:bg-navy-100 transition-colors">
+					<div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 items-stretch">
+						<MotionItem className="h-full">
+							<div className="h-full text-center p-6 rounded-lg bg-navy-50 hover:bg-navy-100 transition-colors flex flex-col">
 								<div className="w-16 h-16 bg-electric-100 rounded-full flex items-center justify-center mx-auto mb-4">
 									<CheckCircle className="w-8 h-8 text-electric-600" />
 								</div>
 								<h3 className="font-serif text-xl font-semibold text-navy-900 mb-2">
 									Certified Talent
 								</h3>
-								<p className="text-navy-700 text-sm">
+								<p className="text-navy-700 text-sm mt-auto">
 									Paralegals trained in AI tools, document review, legal research, and case management.
 								</p>
 							</div>
 						</MotionItem>
 
-						<MotionItem>
-							<div className="text-center p-6 rounded-lg bg-navy-50 hover:bg-navy-100 transition-colors">
+						<MotionItem className="h-full">
+							<div className="h-full text-center p-6 rounded-lg bg-navy-50 hover:bg-navy-100 transition-colors flex flex-col">
 								<div className="w-16 h-16 bg-electric-100 rounded-full flex items-center justify-center mx-auto mb-4">
 									<Users className="w-8 h-8 text-electric-600" />
 								</div>
 								<h3 className="font-serif text-xl font-semibold text-navy-900 mb-2">
 									Rigorous Vetting
 								</h3>
-								<p className="text-navy-700 text-sm">
+								<p className="text-navy-700 text-sm mt-auto">
 									Multi-stage assessments ensure only top-tier paralegals are shortlisted.
 								</p>
 							</div>
 						</MotionItem>
 
-						<MotionItem>
-							<div className="text-center p-6 rounded-lg bg-navy-50 hover:bg-navy-100 transition-colors">
+						<MotionItem className="h-full">
+							<div className="h-full text-center p-6 rounded-lg bg-navy-50 hover:bg-navy-100 transition-colors flex flex-col">
 								<div className="w-16 h-16 bg-electric-100 rounded-full flex items-center justify-center mx-auto mb-4">
 									<Globe className="w-8 h-8 text-electric-600" />
 								</div>
 								<h3 className="font-serif text-xl font-semibold text-navy-900 mb-2">
 									Global Coverage
 								</h3>
-								<p className="text-navy-700 text-sm">
+								<p className="text-navy-700 text-sm mt-auto">
 									Access multilingual talent across time zones.
 								</p>
 							</div>
 						</MotionItem>
 
-						<MotionItem>
-							<div className="text-center p-6 rounded-lg bg-navy-50 hover:bg-navy-100 transition-colors">
+						<MotionItem className="h-full">
+							<div className="h-full text-center p-6 rounded-lg bg-navy-50 hover:bg-navy-100 transition-colors flex flex-col">
 								<div className="w-16 h-16 bg-electric-100 rounded-full flex items-center justify-center mx-auto mb-4">
 									<DollarSign className="w-8 h-8 text-electric-600" />
 								</div>
 								<h3 className="font-serif text-xl font-semibold text-navy-900 mb-2">
 									Cost-Efficient Recruitment
 								</h3>
-								<p className="text-navy-700 text-sm">
+								<p className="text-navy-700 text-sm mt-auto">
 									Reduce overheads without compromising quality.
 								</p>
 							</div>
@@ -225,9 +225,9 @@ export default function Employers() {
 			{/* CTA Section */}
 			<MotionSection id="contact" className="py-20 bg-navy-900 text-white" variant="fade">
 				<div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-					<h2 className="font-serif text-3xl md:text-4xl font-bold mb-6">
+					<p className="font-serif text-3xl md:text-4xl font-bold mb-6">
 						Ready to Hire AI-Certified Paralegals?
-					</h2>
+					</p>
 					<p className="text-xl text-navy-200 mb-8">
 						Submit your vacancy brief today and receive a curated shortlist of pre-vetted, 
 						AI-certified paralegals within 48 hours.

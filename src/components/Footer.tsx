@@ -19,7 +19,7 @@ export const Footer: React.FC = () => {
 
           {/* Quick Links */}
           <div>
-            <h3 className="font-serif text-lg font-semibold mb-4">Quick Links</h3>
+            <p className="font-serif text-lg font-semibold mb-4">Quick Links</p>
             <ul className="space-y-2">
               <li>
                 <Link href="/employers" className="text-navy-200 hover:text-white text-sm transition-colors">
@@ -46,7 +46,7 @@ export const Footer: React.FC = () => {
 
           {/* Contact */}
           <div>
-            <h3 className="font-serif text-lg font-semibold mb-4">Contact</h3>
+            <p className="font-serif text-lg font-semibold mb-4">Contact</p>
             <ul className="space-y-2 text-sm text-navy-200">
               <li>London, UK</li>
               <li>New York, USA</li>

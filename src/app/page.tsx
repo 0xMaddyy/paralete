@@ -42,58 +42,58 @@ export default function Home() {
             </h2>
           </div>
           
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-            <MotionItem>
-              <div className="text-center p-6 rounded-lg bg-navy-50 hover:bg-navy-100 transition-colors">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 items-stretch">
+            <MotionItem className="h-full">
+              <div className="h-full text-center p-6 rounded-lg bg-navy-50 hover:bg-navy-100 transition-colors flex flex-col">
                 <div className="w-16 h-16 bg-electric-100 rounded-full flex items-center justify-center mx-auto mb-4">
                   <Shield className="w-8 h-8 text-electric-600" />
                 </div>
                 <h3 className="font-serif text-xl font-semibold text-navy-900 mb-2">
                   Rigorous Vetting
                 </h3>
-                <p className="text-navy-700 text-sm">
+                <p className="text-navy-700 text-sm mt-auto">
                   Only 15% of applicants pass our legal aptitude, AI skills, and case review assessments.
                 </p>
               </div>
             </MotionItem>
 
-            <MotionItem>
-              <div className="text-center p-6 rounded-lg bg-navy-50 hover:bg-navy-100 transition-colors">
+            <MotionItem className="h-full">
+              <div className="h-full text-center p-6 rounded-lg bg-navy-50 hover:bg-navy-100 transition-colors flex flex-col">
                 <div className="w-16 h-16 bg-electric-100 rounded-full flex items-center justify-center mx-auto mb-4">
                   <Zap className="w-8 h-8 text-electric-600" />
                 </div>
                 <h3 className="font-serif text-xl font-semibold text-navy-900 mb-2">
                   AI Certification
                 </h3>
-                <p className="text-navy-700 text-sm">
+                <p className="text-navy-700 text-sm mt-auto">
                   Training includes Casetext CoCounsel, Harvey AI, and industry-standard case management tools.
                 </p>
               </div>
             </MotionItem>
 
-            <MotionItem>
-              <div className="text-center p-6 rounded-lg bg-navy-50 hover:bg-navy-100 transition-colors">
+            <MotionItem className="h-full">
+              <div className="h-full text-center p-6 rounded-lg bg-navy-50 hover:bg-navy-100 transition-colors flex flex-col">
                 <div className="w-16 h-16 bg-electric-100 rounded-full flex items-center justify-center mx-auto mb-4">
                   <Globe className="w-8 h-8 text-electric-600" />
                 </div>
                 <h3 className="font-serif text-xl font-semibold text-navy-900 mb-2">
                   Global Talent
                 </h3>
-                <p className="text-navy-700 text-sm">
+                <p className="text-navy-700 text-sm mt-auto">
                   Candidates sourced from South Africa, India, Australia, and New Zealand for placements worldwide.
                 </p>
               </div>
             </MotionItem>
 
-            <MotionItem>
-              <div className="text-center p-6 rounded-lg bg-navy-50 hover:bg-navy-100 transition-colors">
+            <MotionItem className="h-full">
+              <div className="h-full text-center p-6 rounded-lg bg-navy-50 hover:bg-navy-100 transition-colors flex flex-col">
                 <div className="w-16 h-16 bg-electric-100 rounded-full flex items-center justify-center mx-auto mb-4">
                   <Award className="w-8 h-8 text-electric-600" />
                 </div>
                 <h3 className="font-serif text-xl font-semibold text-navy-900 mb-2">
                   Proven Value
                 </h3>
-                <p className="text-navy-700 text-sm">
+                <p className="text-navy-700 text-sm mt-auto">
                   Reduce operational costs and boost billing efficiency with flexible recruitment models.
                 </p>
               </div>
@@ -106,9 +106,9 @@ export default function Home() {
       <MotionSection className="py-16 bg-navy-900 text-white" variant="fade">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
-            <h2 className="font-serif text-2xl md:text-3xl font-bold mb-8">
+            <p className="font-serif text-2xl md:text-3xl font-bold mb-8 text-electric-400">
               Trusted by International Law Firms
-            </h2>
+            </p>
             <div className="flex flex-wrap justify-center items-center gap-8 text-navy-200">
               <div className="flex items-center space-x-2">
                 <CheckCircle className="w-5 h-5 text-electric-400" />

@@ -35,44 +35,44 @@ export default function About() {
             </h2>
           </div>
           
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            <MotionItem>
-              <div className="text-center p-6 rounded-lg bg-navy-50 hover:bg-navy-100 transition-colors">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch">
+            <MotionItem className="h-full">
+              <div className="h-full text-center p-6 rounded-lg bg-navy-50 hover:bg-navy-100 transition-colors flex flex-col">
                 <div className="w-16 h-16 bg-electric-100 rounded-full flex items-center justify-center mx-auto mb-4">
                   <Users className="w-8 h-8 text-electric-600" />
                 </div>
                 <h3 className="font-serif text-xl font-semibold text-navy-900 mb-2">
                   Strategic Assets
                 </h3>
-                <p className="text-navy-700 text-sm">
+                <p className="text-navy-700 text-sm mt-auto">
                   Paralegals are strategic assets, not just assistants. They drive innovation and efficiency in modern law firms.
                 </p>
               </div>
             </MotionItem>
 
-            <MotionItem>
-              <div className="text-center p-6 rounded-lg bg-navy-50 hover:bg-navy-100 transition-colors">
+            <MotionItem className="h-full">
+              <div className="h-full text-center p-6 rounded-lg bg-navy-50 hover:bg-navy-100 transition-colors flex flex-col">
                 <div className="w-16 h-16 bg-electric-100 rounded-full flex items-center justify-center mx-auto mb-4">
                   <Lightbulb className="w-8 h-8 text-electric-600" />
                 </div>
                 <h3 className="font-serif text-xl font-semibold text-navy-900 mb-2">
                   AI Transformation
                 </h3>
-                <p className="text-navy-700 text-sm">
+                <p className="text-navy-700 text-sm mt-auto">
                   AI is reshaping the profession — early adopters will thrive. We prepare our candidates for this future.
                 </p>
               </div>
             </MotionItem>
 
-            <MotionItem>
-              <div className="text-center p-6 rounded-lg bg-navy-50 hover:bg-navy-100 transition-colors">
+            <MotionItem className="h-full">
+              <div className="h-full text-center p-6 rounded-lg bg-navy-50 hover:bg-navy-100 transition-colors flex flex-col">
                 <div className="w-16 h-16 bg-electric-100 rounded-full flex items-center justify-center mx-auto mb-4">
                   <Award className="w-8 h-8 text-electric-600" />
                 </div>
                 <h3 className="font-serif text-xl font-semibold text-navy-900 mb-2">
                   World-Class Training
                 </h3>
-                <p className="text-navy-700 text-sm">
+                <p className="text-navy-700 text-sm mt-auto">
                   Ambitious paralegals deserve world-class training and global opportunities to reach their potential.
                 </p>
               </div>
@@ -93,9 +93,9 @@ export default function About() {
             </p>
           </div>
           
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            <MotionItem>
-              <div className="text-center">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch">
+            <MotionItem className="h-full">
+              <div className="h-full text-center">
                 <div className="w-16 h-16 bg-electric-600 text-white rounded-full flex items-center justify-center mx-auto mb-4">
                   <Briefcase className="w-8 h-8" />
                 </div>
@@ -108,8 +108,8 @@ export default function About() {
               </div>
             </MotionItem>
 
-            <MotionItem>
-              <div className="text-center">
+            <MotionItem className="h-full">
+              <div className="h-full text-center">
                 <div className="w-16 h-16 bg-electric-600 text-white rounded-full flex items-center justify-center mx-auto mb-4">
                   <Award className="w-8 h-8" />
                 </div>
@@ -122,8 +122,8 @@ export default function About() {
               </div>
             </MotionItem>
 
-            <MotionItem>
-              <div className="text-center">
+            <MotionItem className="h-full">
+              <div className="h-full text-center">
                 <div className="w-16 h-16 bg-electric-600 text-white rounded-full flex items-center justify-center mx-auto mb-4">
                   <Globe className="w-8 h-8" />
                 </div>
@@ -189,17 +189,17 @@ export default function About() {
       <MotionSection className="py-20 bg-navy-900 text-white" variant="fade">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h2 className="font-serif text-3xl md:text-4xl font-bold mb-4">
+            <p className="font-serif text-3xl md:text-4xl font-bold mb-4">
               Our Values
-            </h2>
+            </p>
             <p className="text-xl text-navy-200 max-w-3xl mx-auto">
               The principles that guide everything we do at Paralete
             </p>
           </div>
           
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            <MotionItem>
-              <div className="text-center">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch">
+            <MotionItem className="h-full">
+              <div className="h-full text-center">
                 <div className="w-16 h-16 bg-electric-600 text-white rounded-full flex items-center justify-center mx-auto mb-4">
                   <Target className="w-8 h-8" />
                 </div>
@@ -212,8 +212,8 @@ export default function About() {
               </div>
             </MotionItem>
 
-            <MotionItem>
-              <div className="text-center">
+            <MotionItem className="h-full">
+              <div className="h-full text-center">
                 <div className="w-16 h-16 bg-electric-600 text-white rounded-full flex items-center justify-center mx-auto mb-4">
                   <Heart className="w-8 h-8" />
                 </div>
@@ -226,8 +226,8 @@ export default function About() {
               </div>
             </MotionItem>
 
-            <MotionItem>
-              <div className="text-center">
+            <MotionItem className="h-full">
+              <div className="h-full text-center">
                 <div className="w-16 h-16 bg-electric-600 text-white rounded-full flex items-center justify-center mx-auto mb-4">
                   <Globe className="w-8 h-8" />
                 </div>

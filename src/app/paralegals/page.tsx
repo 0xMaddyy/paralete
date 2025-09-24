@@ -38,58 +38,58 @@ export default function Paralegals() {
             </h2>
           </div>
           
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-            <MotionItem>
-              <div className="text-center p-6 rounded-lg bg-navy-50 hover:bg-navy-100 transition-colors">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 items-stretch">
+            <MotionItem className="h-full">
+              <div className="h-full text-center p-6 rounded-lg bg-navy-50 hover:bg-navy-100 transition-colors flex flex-col">
                 <div className="w-16 h-16 bg-electric-100 rounded-full flex items-center justify-center mx-auto mb-4">
                   <Zap className="w-8 h-8 text-electric-600" />
                 </div>
                 <h3 className="font-serif text-xl font-semibold text-navy-900 mb-2">
                   AI & Technology Training
                 </h3>
-                <p className="text-navy-700 text-sm">
+                <p className="text-navy-700 text-sm mt-auto">
                   Certification in Casetext, Harvey AI, and leading legal research platforms.
                 </p>
               </div>
             </MotionItem>
 
-            <MotionItem>
-              <div className="text-center p-6 rounded-lg bg-navy-50 hover:bg-navy-100 transition-colors">
+            <MotionItem className="h-full">
+              <div className="h-full text-center p-6 rounded-lg bg-navy-50 hover:bg-navy-100 transition-colors flex flex-col">
                 <div className="w-16 h-16 bg-electric-100 rounded-full flex items-center justify-center mx-auto mb-4">
                   <Globe className="w-8 h-8 text-electric-600" />
                 </div>
                 <h3 className="font-serif text-xl font-semibold text-navy-900 mb-2">
                   Global Opportunities
                 </h3>
-                <p className="text-navy-700 text-sm">
+                <p className="text-navy-700 text-sm mt-auto">
                   Placements across London, Dubai, New York, Hong Kong, and more.
                 </p>
               </div>
             </MotionItem>
 
-            <MotionItem>
-              <div className="text-center p-6 rounded-lg bg-navy-50 hover:bg-navy-100 transition-colors">
+            <MotionItem className="h-full">
+              <div className="h-full text-center p-6 rounded-lg bg-navy-50 hover:bg-navy-100 transition-colors flex flex-col">
                 <div className="w-16 h-16 bg-electric-100 rounded-full flex items-center justify-center mx-auto mb-4">
                   <Users className="w-8 h-8 text-electric-600" />
                 </div>
                 <h3 className="font-serif text-xl font-semibold text-navy-900 mb-2">
                   Career Coaching
                 </h3>
-                <p className="text-navy-700 text-sm">
+                <p className="text-navy-700 text-sm mt-auto">
                   CV writing, interview prep, and mentorship from industry experts.
                 </p>
               </div>
             </MotionItem>
 
-            <MotionItem>
-              <div className="text-center p-6 rounded-lg bg-navy-50 hover:bg-navy-100 transition-colors">
+            <MotionItem className="h-full">
+              <div className="h-full text-center p-6 rounded-lg bg-navy-50 hover:bg-navy-100 transition-colors flex flex-col">
                 <div className="w-16 h-16 bg-electric-100 rounded-full flex items-center justify-center mx-auto mb-4">
                   <Award className="w-8 h-8 text-electric-600" />
                 </div>
                 <h3 className="font-serif text-xl font-semibold text-navy-900 mb-2">
                   Accelerated Career Growth
                 </h3>
-                <p className="text-navy-700 text-sm">
+                <p className="text-navy-700 text-sm mt-auto">
                   Achieve international success while developing resilience, balance, and creativity.
                 </p>
               </div>
@@ -208,9 +208,9 @@ export default function Paralegals() {
       {/* CTA Section */}
       <MotionSection id="contact" className="py-20 bg-navy-900 text-white" variant="fade">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="font-serif text-3xl md:text-4xl font-bold mb-6">
+          <p className="font-serif text-3xl md:text-4xl font-bold mb-6">
             Ready to Launch Your Global Legal Career?
-          </h2>
+          </p>
           <p className="text-xl text-navy-200 mb-8">
             Join thousands of paralegals who have transformed their careers with Paralete. 
             Submit your CV today and take the first step towards international success.

@@ -29,7 +29,7 @@ export const Logo: React.FC<LogoProps> = ({ className = '', size = 'md' }) => {
       
       {/* Text */}
       <div className="flex flex-col">
-        <span className="font-serif font-semibold text-navy-900 text-lg leading-tight">
+        <span className="font-serif font-semibold text-navy-600 text-lg leading-tight">
           PARALETE
         </span>
         <span className="font-sans text-xs text-navy-600 uppercase tracking-wider">

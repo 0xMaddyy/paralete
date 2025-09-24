@@ -195,9 +195,9 @@ export default function Contact() {
               </div>
 
               <div className="mt-12 p-6 bg-navy-50 rounded-lg">
-                <h3 className="font-serif text-xl font-semibold text-navy-900 mb-3">
+                <p className="font-serif text-xl font-semibold text-navy-900 mb-3">
                   Quick Links
-                </h3>
+                </p>
                 <div className="space-y-2">
                   <CTA href="/employers" variant="outline" size="sm">
                     For Employers
