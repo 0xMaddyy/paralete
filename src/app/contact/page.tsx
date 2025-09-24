@@ -1,5 +1,6 @@
 import { CTA } from "@/components/CTA";
 import { Mail, Phone, MapPin, Clock } from "lucide-react";
+import { MotionSection } from "@/components/MotionSection";
 
 export const metadata = {
   title: "Contact Paralete | Get in Touch for Legal Recruitment & Training",
@@ -10,7 +11,7 @@ export default function Contact() {
   return (
     <div className="bg-white">
       {/* Hero Section */}
-      <section className="relative bg-gradient-to-br from-navy-50 to-white py-20 lg:py-32">
+      <MotionSection className="relative bg-gradient-to-br from-navy-50 to-white py-20 lg:py-32" variant="fadeUp">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
             <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl font-bold text-navy-900 mb-6 leading-tight">
@@ -23,10 +24,10 @@ export default function Contact() {
             </p>
           </div>
         </div>
-      </section>
+      </MotionSection>
 
       {/* Contact Information */}
-      <section className="py-20 bg-white">
+      <MotionSection className="py-20 bg-white" variant="fadeUp">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
             {/* Contact Form */}
@@ -212,7 +213,7 @@ export default function Contact() {
             </div>
           </div>
         </div>
-      </section>
+      </MotionSection>
     </div>
   );
 }

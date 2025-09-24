@@ -1,5 +1,6 @@
 import { CTA } from "@/components/CTA";
-import { Globe, Zap, Users, Award, BookOpen, Briefcase } from "lucide-react";
+import { CheckCircle, Globe, Zap, Users, Award, BookOpen, Briefcase } from "lucide-react";
+import { MotionSection, MotionItem } from "@/components/MotionSection";
 
 export const metadata = {
   title: "Paralegal Careers | AI Training & Global Legal Jobs | Paralete.com",
@@ -10,7 +11,7 @@ export default function Paralegals() {
   return (
     <div className="bg-white">
       {/* Hero Section */}
-      <section className="relative bg-gradient-to-br from-navy-50 to-white py-20 lg:py-32">
+      <MotionSection className="relative bg-gradient-to-br from-navy-50 to-white py-20 lg:py-32" variant="fadeUp">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
             <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl font-bold text-navy-900 mb-6 leading-tight">
@@ -18,7 +19,7 @@ export default function Paralegals() {
               <span className="text-electric-600"> Paralete</span>
             </h1>
             <p className="text-xl text-navy-700 mb-8 max-w-4xl mx-auto leading-relaxed">
-              Paralete.com helps ambitious paralegals become tomorrow&apos;s leaders. We provide training, 
+              Paralete.com helps ambitious paralegals become tomorrow's leaders. We provide training, 
               career coaching, and exclusive placements with international firms.
             </p>
             <CTA href="#contact" variant="primary" size="lg" showArrow>
@@ -26,10 +27,10 @@ export default function Paralegals() {
             </CTA>
           </div>
         </div>
-      </section>
+      </MotionSection>
 
       {/* Why Join Paralete */}
-      <section className="py-20 bg-white">
+      <MotionSection className="py-20 bg-white" staggerChildren={0.12}>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="font-serif text-3xl md:text-4xl font-bold text-navy-900 mb-4">
@@ -38,59 +39,67 @@ export default function Paralegals() {
           </div>
           
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-            <div className="text-center p-6 rounded-lg bg-navy-50 hover:bg-navy-100 transition-colors">
-              <div className="w-16 h-16 bg-electric-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                <Zap className="w-8 h-8 text-electric-600" />
+            <MotionItem>
+              <div className="text-center p-6 rounded-lg bg-navy-50 hover:bg-navy-100 transition-colors">
+                <div className="w-16 h-16 bg-electric-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <Zap className="w-8 h-8 text-electric-600" />
+                </div>
+                <h3 className="font-serif text-xl font-semibold text-navy-900 mb-2">
+                  AI & Technology Training
+                </h3>
+                <p className="text-navy-700 text-sm">
+                  Certification in Casetext, Harvey AI, and leading legal research platforms.
+                </p>
               </div>
-              <h3 className="font-serif text-xl font-semibold text-navy-900 mb-2">
-                AI & Technology Training
-              </h3>
-              <p className="text-navy-700 text-sm">
-                Certification in Casetext, Harvey AI, and leading legal research platforms.
-              </p>
-            </div>
+            </MotionItem>
 
-            <div className="text-center p-6 rounded-lg bg-navy-50 hover:bg-navy-100 transition-colors">
-              <div className="w-16 h-16 bg-electric-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                <Globe className="w-8 h-8 text-electric-600" />
+            <MotionItem>
+              <div className="text-center p-6 rounded-lg bg-navy-50 hover:bg-navy-100 transition-colors">
+                <div className="w-16 h-16 bg-electric-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <Globe className="w-8 h-8 text-electric-600" />
+                </div>
+                <h3 className="font-serif text-xl font-semibold text-navy-900 mb-2">
+                  Global Opportunities
+                </h3>
+                <p className="text-navy-700 text-sm">
+                  Placements across London, Dubai, New York, Hong Kong, and more.
+                </p>
               </div>
-              <h3 className="font-serif text-xl font-semibold text-navy-900 mb-2">
-                Global Opportunities
-              </h3>
-              <p className="text-navy-700 text-sm">
-                Placements across London, Dubai, New York, Hong Kong, and more.
-              </p>
-            </div>
+            </MotionItem>
 
-            <div className="text-center p-6 rounded-lg bg-navy-50 hover:bg-navy-100 transition-colors">
-              <div className="w-16 h-16 bg-electric-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                <Users className="w-8 h-8 text-electric-600" />
+            <MotionItem>
+              <div className="text-center p-6 rounded-lg bg-navy-50 hover:bg-navy-100 transition-colors">
+                <div className="w-16 h-16 bg-electric-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <Users className="w-8 h-8 text-electric-600" />
+                </div>
+                <h3 className="font-serif text-xl font-semibold text-navy-900 mb-2">
+                  Career Coaching
+                </h3>
+                <p className="text-navy-700 text-sm">
+                  CV writing, interview prep, and mentorship from industry experts.
+                </p>
               </div>
-              <h3 className="font-serif text-xl font-semibold text-navy-900 mb-2">
-                Career Coaching
-              </h3>
-              <p className="text-navy-700 text-sm">
-                CV writing, interview prep, and mentorship from industry experts.
-              </p>
-            </div>
+            </MotionItem>
 
-            <div className="text-center p-6 rounded-lg bg-navy-50 hover:bg-navy-100 transition-colors">
-              <div className="w-16 h-16 bg-electric-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                <Award className="w-8 h-8 text-electric-600" />
+            <MotionItem>
+              <div className="text-center p-6 rounded-lg bg-navy-50 hover:bg-navy-100 transition-colors">
+                <div className="w-16 h-16 bg-electric-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <Award className="w-8 h-8 text-electric-600" />
+                </div>
+                <h3 className="font-serif text-xl font-semibold text-navy-900 mb-2">
+                  Accelerated Career Growth
+                </h3>
+                <p className="text-navy-700 text-sm">
+                  Achieve international success while developing resilience, balance, and creativity.
+                </p>
               </div>
-              <h3 className="font-serif text-xl font-semibold text-navy-900 mb-2">
-                Accelerated Career Growth
-              </h3>
-              <p className="text-navy-700 text-sm">
-                Achieve international success while developing resilience, balance, and creativity.
-              </p>
-            </div>
+            </MotionItem>
           </div>
         </div>
-      </section>
+      </MotionSection>
 
       {/* Candidate Journey */}
-      <section className="py-20 bg-gradient-to-r from-electric-50 to-navy-50">
+      <MotionSection className="py-20 bg-gradient-to-r from-electric-50 to-navy-50" staggerChildren={0.1}>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="font-serif text-3xl md:text-4xl font-bold text-navy-900 mb-4">
@@ -102,71 +111,81 @@ export default function Paralegals() {
           </div>
           
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8">
-            <div className="text-center">
-              <div className="w-16 h-16 bg-electric-600 text-white rounded-full flex items-center justify-center mx-auto mb-4">
-                <Briefcase className="w-8 h-8" />
+            <MotionItem>
+              <div className="text-center">
+                <div className="w-16 h-16 bg-electric-600 text-white rounded-full flex items-center justify-center mx-auto mb-4">
+                  <Briefcase className="w-8 h-8" />
+                </div>
+                <h3 className="font-serif text-lg font-semibold text-navy-900 mb-2">
+                  Submit CV Confidentially
+                </h3>
+                <p className="text-navy-700 text-sm">
+                  Upload your CV and let us know your career aspirations.
+                </p>
               </div>
-              <h3 className="font-serif text-lg font-semibold text-navy-900 mb-2">
-                Submit CV Confidentially
-              </h3>
-              <p className="text-navy-700 text-sm">
-                Upload your CV and let us know your career aspirations.
-              </p>
-            </div>
+            </MotionItem>
 
-            <div className="text-center">
-              <div className="w-16 h-16 bg-electric-600 text-white rounded-full flex items-center justify-center mx-auto mb-4">
-                <Users className="w-8 h-8" />
+            <MotionItem>
+              <div className="text-center">
+                <div className="w-16 h-16 bg-electric-600 text-white rounded-full flex items-center justify-center mx-auto mb-4">
+                  <Users className="w-8 h-8" />
+                </div>
+                <h3 className="font-serif text-lg font-semibold text-navy-900 mb-2">
+                  Receive Career Coaching
+                </h3>
+                <p className="text-navy-700 text-sm">
+                  Get personalized guidance on CV optimization and interview skills.
+                </p>
               </div>
-              <h3 className="font-serif text-lg font-semibold text-navy-900 mb-2">
-                Receive Career Coaching
-              </h3>
-              <p className="text-navy-700 text-sm">
-                Get personalized guidance on CV optimization and interview skills.
-              </p>
-            </div>
+            </MotionItem>
 
-            <div className="text-center">
-              <div className="w-16 h-16 bg-electric-600 text-white rounded-full flex items-center justify-center mx-auto mb-4">
-                <Globe className="w-8 h-8" />
+            <MotionItem>
+              <div className="text-center">
+                <div className="w-16 h-16 bg-electric-600 text-white rounded-full flex items-center justify-center mx-auto mb-4">
+                  <Globe className="w-8 h-8" />
+                </div>
+                <h3 className="font-serif text-lg font-semibold text-navy-900 mb-2">
+                  Access Exclusive Roles
+                </h3>
+                <p className="text-navy-700 text-sm">
+                  Be matched with international opportunities not available elsewhere.
+                </p>
               </div>
-              <h3 className="font-serif text-lg font-semibold text-navy-900 mb-2">
-                Access Exclusive Roles
-              </h3>
-              <p className="text-navy-700 text-sm">
-                Be matched with international opportunities not available elsewhere.
-              </p>
-            </div>
+            </MotionItem>
 
-            <div className="text-center">
-              <div className="w-16 h-16 bg-electric-600 text-white rounded-full flex items-center justify-center mx-auto mb-4">
-                <BookOpen className="w-8 h-8" />
+            <MotionItem>
+              <div className="text-center">
+                <div className="w-16 h-16 bg-electric-600 text-white rounded-full flex items-center justify-center mx-auto mb-4">
+                  <BookOpen className="w-8 h-8" />
+                </div>
+                <h3 className="font-serif text-lg font-semibold text-navy-900 mb-2">
+                  Gain AI Certification
+                </h3>
+                <p className="text-navy-700 text-sm">
+                  Complete Paralete Academy training in cutting-edge legal AI tools.
+                </p>
               </div>
-              <h3 className="font-serif text-lg font-semibold text-navy-900 mb-2">
-                Gain AI Certification
-              </h3>
-              <p className="text-navy-700 text-sm">
-                Complete Paralete Academy training in cutting-edge legal AI tools.
-              </p>
-            </div>
+            </MotionItem>
 
-            <div className="text-center">
-              <div className="w-16 h-16 bg-electric-600 text-white rounded-full flex items-center justify-center mx-auto mb-4">
-                <Award className="w-8 h-8" />
+            <MotionItem>
+              <div className="text-center">
+                <div className="w-16 h-16 bg-electric-600 text-white rounded-full flex items-center justify-center mx-auto mb-4">
+                  <Award className="w-8 h-8" />
+                </div>
+                <h3 className="font-serif text-lg font-semibold text-navy-900 mb-2">
+                  Build Global Career
+                </h3>
+                <p className="text-navy-700 text-sm">
+                  Launch your international legal career with ongoing support.
+                </p>
               </div>
-              <h3 className="font-serif text-lg font-semibold text-navy-900 mb-2">
-                Build Global Career
-              </h3>
-              <p className="text-navy-700 text-sm">
-                Launch your international legal career with ongoing support.
-              </p>
-            </div>
+            </MotionItem>
           </div>
         </div>
-      </section>
+      </MotionSection>
 
       {/* Testimonial */}
-      <section className="py-20 bg-white">
+      <MotionSection className="py-20 bg-white" variant="fade">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
             <div className="bg-navy-50 rounded-lg p-8">
@@ -174,9 +193,9 @@ export default function Paralegals() {
                 <Users className="w-8 h-8 text-electric-600" />
               </div>
               <blockquote className="text-xl text-navy-700 italic mb-4">
-                &ldquo;Paralete helped me secure a role in Dubai within 6 weeks of certification. 
+                "Paralete helped me secure a role in Dubai within 6 weeks of certification. 
                 The AI training was game-changing, and the career coaching prepared me perfectly 
-                for international opportunities.&rdquo;
+                for international opportunities."
               </blockquote>
               <cite className="text-navy-600 font-medium">
                 — Aisha M., Academy Graduate
@@ -184,10 +203,10 @@ export default function Paralegals() {
             </div>
           </div>
         </div>
-      </section>
+      </MotionSection>
 
       {/* CTA Section */}
-      <section id="contact" className="py-20 bg-navy-900 text-white">
+      <MotionSection id="contact" className="py-20 bg-navy-900 text-white" variant="fade">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="font-serif text-3xl md:text-4xl font-bold mb-6">
             Ready to Launch Your Global Legal Career?
@@ -200,7 +219,7 @@ export default function Paralegals() {
             Submit Your CV Today
           </CTA>
         </div>
-      </section>
+      </MotionSection>
     </div>
   );
 }

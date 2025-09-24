@@ -1,11 +1,12 @@
 import { CTA } from "@/components/CTA";
 import { CheckCircle, Globe, Shield, Zap, Award } from "lucide-react";
+import { MotionSection, MotionItem } from "@/components/MotionSection";
 
 export default function Home() {
   return (
     <div className="bg-white">
       {/* Hero Section */}
-      <section className="relative bg-gradient-to-br from-navy-50 to-white py-20 lg:py-32">
+      <MotionSection className="relative bg-gradient-to-br from-navy-50 to-white py-20 lg:py-32" variant="fadeUp">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
             <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl font-bold text-navy-900 mb-6 leading-tight">
@@ -30,10 +31,10 @@ export default function Home() {
             </div>
           </div>
         </div>
-      </section>
+      </MotionSection>
 
       {/* Why Choose Paralete */}
-      <section className="py-20 bg-white">
+      <MotionSection className="py-20 bg-white" staggerChildren={0.12}>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="font-serif text-3xl md:text-4xl font-bold text-navy-900 mb-4">
@@ -42,59 +43,67 @@ export default function Home() {
           </div>
           
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-            <div className="text-center p-6 rounded-lg bg-navy-50 hover:bg-navy-100 transition-colors">
-              <div className="w-16 h-16 bg-electric-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                <Shield className="w-8 h-8 text-electric-600" />
+            <MotionItem>
+              <div className="text-center p-6 rounded-lg bg-navy-50 hover:bg-navy-100 transition-colors">
+                <div className="w-16 h-16 bg-electric-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <Shield className="w-8 h-8 text-electric-600" />
+                </div>
+                <h3 className="font-serif text-xl font-semibold text-navy-900 mb-2">
+                  Rigorous Vetting
+                </h3>
+                <p className="text-navy-700 text-sm">
+                  Only 15% of applicants pass our legal aptitude, AI skills, and case review assessments.
+                </p>
               </div>
-              <h3 className="font-serif text-xl font-semibold text-navy-900 mb-2">
-                Rigorous Vetting
-              </h3>
-              <p className="text-navy-700 text-sm">
-                Only 15% of applicants pass our legal aptitude, AI skills, and case review assessments.
-              </p>
-            </div>
+            </MotionItem>
 
-            <div className="text-center p-6 rounded-lg bg-navy-50 hover:bg-navy-100 transition-colors">
-              <div className="w-16 h-16 bg-electric-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                <Zap className="w-8 h-8 text-electric-600" />
+            <MotionItem>
+              <div className="text-center p-6 rounded-lg bg-navy-50 hover:bg-navy-100 transition-colors">
+                <div className="w-16 h-16 bg-electric-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <Zap className="w-8 h-8 text-electric-600" />
+                </div>
+                <h3 className="font-serif text-xl font-semibold text-navy-900 mb-2">
+                  AI Certification
+                </h3>
+                <p className="text-navy-700 text-sm">
+                  Training includes Casetext CoCounsel, Harvey AI, and industry-standard case management tools.
+                </p>
               </div>
-              <h3 className="font-serif text-xl font-semibold text-navy-900 mb-2">
-                AI Certification
-              </h3>
-              <p className="text-navy-700 text-sm">
-                Training includes Casetext CoCounsel, Harvey AI, and industry-standard case management tools.
-              </p>
-            </div>
+            </MotionItem>
 
-            <div className="text-center p-6 rounded-lg bg-navy-50 hover:bg-navy-100 transition-colors">
-              <div className="w-16 h-16 bg-electric-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                <Globe className="w-8 h-8 text-electric-600" />
+            <MotionItem>
+              <div className="text-center p-6 rounded-lg bg-navy-50 hover:bg-navy-100 transition-colors">
+                <div className="w-16 h-16 bg-electric-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <Globe className="w-8 h-8 text-electric-600" />
+                </div>
+                <h3 className="font-serif text-xl font-semibold text-navy-900 mb-2">
+                  Global Talent
+                </h3>
+                <p className="text-navy-700 text-sm">
+                  Candidates sourced from South Africa, India, Australia, and New Zealand for placements worldwide.
+                </p>
               </div>
-              <h3 className="font-serif text-xl font-semibold text-navy-900 mb-2">
-                Global Talent
-              </h3>
-              <p className="text-navy-700 text-sm">
-                Candidates sourced from South Africa, India, Australia, and New Zealand for placements worldwide.
-              </p>
-            </div>
+            </MotionItem>
 
-            <div className="text-center p-6 rounded-lg bg-navy-50 hover:bg-navy-100 transition-colors">
-              <div className="w-16 h-16 bg-electric-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                <Award className="w-8 h-8 text-electric-600" />
+            <MotionItem>
+              <div className="text-center p-6 rounded-lg bg-navy-50 hover:bg-navy-100 transition-colors">
+                <div className="w-16 h-16 bg-electric-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <Award className="w-8 h-8 text-electric-600" />
+                </div>
+                <h3 className="font-serif text-xl font-semibold text-navy-900 mb-2">
+                  Proven Value
+                </h3>
+                <p className="text-navy-700 text-sm">
+                  Reduce operational costs and boost billing efficiency with flexible recruitment models.
+                </p>
               </div>
-              <h3 className="font-serif text-xl font-semibold text-navy-900 mb-2">
-                Proven Value
-              </h3>
-              <p className="text-navy-700 text-sm">
-                Reduce operational costs and boost billing efficiency with flexible recruitment models.
-              </p>
-            </div>
+            </MotionItem>
           </div>
         </div>
-      </section>
+      </MotionSection>
 
       {/* Trust Block */}
-      <section className="py-16 bg-navy-900 text-white">
+      <MotionSection className="py-16 bg-navy-900 text-white" variant="fade">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
             <h2 className="font-serif text-2xl md:text-3xl font-bold mb-8">
@@ -116,33 +125,39 @@ export default function Home() {
             </div>
           </div>
         </div>
-      </section>
+      </MotionSection>
 
       {/* Stats Section */}
-      <section className="py-20 bg-gradient-to-r from-electric-50 to-navy-50">
+      <MotionSection className="py-20 bg-gradient-to-r from-electric-50 to-navy-50" variant="fadeUp">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
-            <div>
-              <div className="text-4xl font-bold text-electric-600 mb-2">15%</div>
-              <div className="text-navy-700 font-medium">Pass Rate</div>
-              <div className="text-navy-600 text-sm">Rigorous vetting process</div>
-            </div>
-            <div>
-              <div className="text-4xl font-bold text-electric-600 mb-2">50+</div>
-              <div className="text-navy-700 font-medium">Countries</div>
-              <div className="text-navy-600 text-sm">Global placements</div>
-            </div>
-            <div>
-              <div className="text-4xl font-bold text-electric-600 mb-2">100%</div>
-              <div className="text-navy-700 font-medium">AI Certified</div>
-              <div className="text-navy-600 text-sm">All candidates trained</div>
-            </div>
+            <MotionItem>
+              <div>
+                <div className="text-4xl font-bold text-electric-600 mb-2">15%</div>
+                <div className="text-navy-700 font-medium">Pass Rate</div>
+                <div className="text-navy-600 text-sm">Rigorous vetting process</div>
+              </div>
+            </MotionItem>
+            <MotionItem>
+              <div>
+                <div className="text-4xl font-bold text-electric-600 mb-2">50+</div>
+                <div className="text-navy-700 font-medium">Countries</div>
+                <div className="text-navy-600 text-sm">Global placements</div>
+              </div>
+            </MotionItem>
+            <MotionItem>
+              <div>
+                <div className="text-4xl font-bold text-electric-600 mb-2">100%</div>
+                <div className="text-navy-700 font-medium">AI Certified</div>
+                <div className="text-navy-600 text-sm">All candidates trained</div>
+              </div>
+            </MotionItem>
           </div>
         </div>
-      </section>
+      </MotionSection>
 
       {/* CTA Section */}
-      <section className="py-20 bg-white">
+      <MotionSection className="py-20 bg-white" variant="fadeUp">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="font-serif text-3xl md:text-4xl font-bold text-navy-900 mb-6">
             Ready to Transform Your Legal Team?
@@ -159,7 +174,7 @@ export default function Home() {
             </CTA>
           </div>
         </div>
-      </section>
+      </MotionSection>
     </div>
   );
 }

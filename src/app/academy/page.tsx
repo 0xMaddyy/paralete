@@ -1,5 +1,6 @@
 import { CTA } from "@/components/CTA";
-import { CheckCircle, Globe, Zap, Users, Award, Clock, Briefcase, Network } from "lucide-react";
+import { CheckCircle, Globe, Zap, Users, Award, Clock, Network, Briefcase } from "lucide-react";
+import { MotionSection, MotionItem } from "@/components/MotionSection";
 
 export const metadata = {
   title: "Paralete Academy | AI Legal Training & Global Certification",
@@ -10,7 +11,7 @@ export default function Academy() {
   return (
     <div className="bg-white">
       {/* Hero Section */}
-      <section className="relative bg-gradient-to-br from-navy-50 to-white py-20 lg:py-32">
+      <MotionSection className="relative bg-gradient-to-br from-navy-50 to-white py-20 lg:py-32" variant="fadeUp">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
             <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl font-bold text-navy-900 mb-6 leading-tight">
@@ -31,10 +32,10 @@ export default function Academy() {
             </div>
           </div>
         </div>
-      </section>
+      </MotionSection>
 
       {/* Our Programs */}
-      <section id="programs" className="py-20 bg-white">
+      <MotionSection id="programs" className="py-20 bg-white" staggerChildren={0.12}>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="font-serif text-3xl md:text-4xl font-bold text-navy-900 mb-4">
@@ -44,151 +45,159 @@ export default function Academy() {
           
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
             {/* AI Certification Bootcamp */}
-            <div className="bg-gradient-to-br from-electric-50 to-navy-50 rounded-lg p-8 border border-electric-200">
-              <div className="w-16 h-16 bg-electric-600 text-white rounded-full flex items-center justify-center mb-6">
-                <Zap className="w-8 h-8" />
+            <MotionItem>
+              <div className="bg-gradient-to-br from-electric-50 to-navy-50 rounded-lg p-8 border border-electric-200">
+                <div className="w-16 h-16 bg-electric-600 text-white rounded-full flex items-center justify-center mb-6">
+                  <Zap className="w-8 h-8" />
+                </div>
+                <h3 className="font-serif text-2xl font-bold text-navy-900 mb-4">
+                  AI Certification Bootcamp
+                </h3>
+                <p className="text-navy-700 mb-6">
+                  4-day online course led by AI legal tech pioneers covering research tools, 
+                  document automation, case analytics, and client-facing platforms.
+                </p>
+                <ul className="space-y-2 mb-6">
+                  <li className="flex items-center text-navy-700">
+                    <CheckCircle className="w-5 h-5 text-electric-600 mr-2" />
+                    Casetext CoCounsel mastery
+                  </li>
+                  <li className="flex items-center text-navy-700">
+                    <CheckCircle className="w-5 h-5 text-electric-600 mr-2" />
+                    Harvey AI implementation
+                  </li>
+                  <li className="flex items-center text-navy-700">
+                    <CheckCircle className="w-5 h-5 text-electric-600 mr-2" />
+                    Document automation workflows
+                  </li>
+                  <li className="flex items-center text-navy-700">
+                    <CheckCircle className="w-5 h-5 text-electric-600 mr-2" />
+                    Case analytics and insights
+                  </li>
+                </ul>
+                <div className="flex items-center text-navy-600 text-sm">
+                  <Clock className="w-4 h-4 mr-2" />
+                  4 days intensive training
+                </div>
               </div>
-              <h3 className="font-serif text-2xl font-bold text-navy-900 mb-4">
-                AI Certification Bootcamp
-              </h3>
-              <p className="text-navy-700 mb-6">
-                4-day online course led by AI legal tech pioneers covering research tools, 
-                document automation, case analytics, and client-facing platforms.
-              </p>
-              <ul className="space-y-2 mb-6">
-                <li className="flex items-center text-navy-700">
-                  <CheckCircle className="w-5 h-5 text-electric-600 mr-2" />
-                  Casetext CoCounsel mastery
-                </li>
-                <li className="flex items-center text-navy-700">
-                  <CheckCircle className="w-5 h-5 text-electric-600 mr-2" />
-                  Harvey AI implementation
-                </li>
-                <li className="flex items-center text-navy-700">
-                  <CheckCircle className="w-5 h-5 text-electric-600 mr-2" />
-                  Document automation workflows
-                </li>
-                <li className="flex items-center text-navy-700">
-                  <CheckCircle className="w-5 h-5 text-electric-600 mr-2" />
-                  Case analytics and insights
-                </li>
-              </ul>
-              <div className="flex items-center text-navy-600 text-sm">
-                <Clock className="w-4 h-4 mr-2" />
-                4 days intensive training
-              </div>
-            </div>
+            </MotionItem>
 
             {/* Global Work Placements */}
-            <div className="bg-gradient-to-br from-navy-50 to-electric-50 rounded-lg p-8 border border-navy-200">
-              <div className="w-16 h-16 bg-navy-600 text-white rounded-full flex items-center justify-center mb-6">
-                <Globe className="w-8 h-8" />
+            <MotionItem>
+              <div className="bg-gradient-to-br from-navy-50 to-electric-50 rounded-lg p-8 border border-navy-200">
+                <div className="w-16 h-16 bg-navy-600 text-white rounded-full flex items-center justify-center mb-6">
+                  <Globe className="w-8 h-8" />
+                </div>
+                <h3 className="font-serif text-2xl font-bold text-navy-900 mb-4">
+                  Global Work Placements
+                </h3>
+                <p className="text-navy-700 mb-6">
+                  Opportunities in London, New York, Dubai, Hong Kong, Sydney, and other major legal markets worldwide.
+                </p>
+                <ul className="space-y-2 mb-6">
+                  <li className="flex items-center text-navy-700">
+                    <CheckCircle className="w-5 h-5 text-navy-600 mr-2" />
+                    International law firm placements
+                  </li>
+                  <li className="flex items-center text-navy-700">
+                    <CheckCircle className="w-5 h-5 text-navy-600 mr-2" />
+                    Corporate legal departments
+                  </li>
+                  <li className="flex items-center text-navy-700">
+                    <CheckCircle className="w-5 h-5 text-navy-600 mr-2" />
+                    Government legal positions
+                  </li>
+                  <li className="flex items-center text-navy-700">
+                    <CheckCircle className="w-5 h-5 text-navy-600 mr-2" />
+                    In-house counsel opportunities
+                  </li>
+                </ul>
+                <div className="flex items-center text-navy-600 text-sm">
+                  <Globe className="w-4 h-4 mr-2" />
+                  50+ countries available
+                </div>
               </div>
-              <h3 className="font-serif text-2xl font-bold text-navy-900 mb-4">
-                Global Work Placements
-              </h3>
-              <p className="text-navy-700 mb-6">
-                Opportunities in London, New York, Dubai, Hong Kong, Sydney, and other major legal markets worldwide.
-              </p>
-              <ul className="space-y-2 mb-6">
-                <li className="flex items-center text-navy-700">
-                  <CheckCircle className="w-5 h-5 text-navy-600 mr-2" />
-                  International law firm placements
-                </li>
-                <li className="flex items-center text-navy-700">
-                  <CheckCircle className="w-5 h-5 text-navy-600 mr-2" />
-                  Corporate legal departments
-                </li>
-                <li className="flex items-center text-navy-700">
-                  <CheckCircle className="w-5 h-5 text-navy-600 mr-2" />
-                  Government legal positions
-                </li>
-                <li className="flex items-center text-navy-700">
-                  <CheckCircle className="w-5 h-5 text-navy-600 mr-2" />
-                  In-house counsel opportunities
-                </li>
-              </ul>
-              <div className="flex items-center text-navy-600 text-sm">
-                <Globe className="w-4 h-4 mr-2" />
-                50+ countries available
-              </div>
-            </div>
+            </MotionItem>
 
             {/* Exchange Programmes */}
-            <div className="bg-gradient-to-br from-emerald-50 to-navy-50 rounded-lg p-8 border border-emerald-200">
-              <div className="w-16 h-16 bg-emerald-600 text-white rounded-full flex items-center justify-center mb-6">
-                <Users className="w-8 h-8" />
+            <MotionItem>
+              <div className="bg-gradient-to-br from-emerald-50 to-navy-50 rounded-lg p-8 border border-emerald-200">
+                <div className="w-16 h-16 bg-emerald-600 text-white rounded-full flex items-center justify-center mb-6">
+                  <Users className="w-8 h-8" />
+                </div>
+                <h3 className="font-serif text-2xl font-bold text-navy-900 mb-4">
+                  Exchange Programmes
+                </h3>
+                <p className="text-navy-700 mb-6">
+                  Connect paralegals from South Africa, India, Australia, and New Zealand with global firms.
+                </p>
+                <ul className="space-y-2 mb-6">
+                  <li className="flex items-center text-navy-700">
+                    <CheckCircle className="w-5 h-5 text-emerald-600 mr-2" />
+                    Cross-cultural legal experience
+                  </li>
+                  <li className="flex items-center text-navy-700">
+                    <CheckCircle className="w-5 h-5 text-emerald-600 mr-2" />
+                    International networking
+                  </li>
+                  <li className="flex items-center text-navy-700">
+                    <CheckCircle className="w-5 h-5 text-emerald-600 mr-2" />
+                    Language skill development
+                  </li>
+                  <li className="flex items-center text-navy-700">
+                    <CheckCircle className="w-5 h-5 text-emerald-600 mr-2" />
+                    Global perspective building
+                  </li>
+                </ul>
+                <div className="flex items-center text-navy-600 text-sm">
+                  <Users className="w-4 h-4 mr-2" />
+                  Multi-country exchanges
+                </div>
               </div>
-              <h3 className="font-serif text-2xl font-bold text-navy-900 mb-4">
-                Exchange Programmes
-              </h3>
-              <p className="text-navy-700 mb-6">
-                Connect paralegals from South Africa, India, Australia, and New Zealand with global firms.
-              </p>
-              <ul className="space-y-2 mb-6">
-                <li className="flex items-center text-navy-700">
-                  <CheckCircle className="w-5 h-5 text-emerald-600 mr-2" />
-                  Cross-cultural legal experience
-                </li>
-                <li className="flex items-center text-navy-700">
-                  <CheckCircle className="w-5 h-5 text-emerald-600 mr-2" />
-                  International networking
-                </li>
-                <li className="flex items-center text-navy-700">
-                  <CheckCircle className="w-5 h-5 text-emerald-600 mr-2" />
-                  Language skill development
-                </li>
-                <li className="flex items-center text-navy-700">
-                  <CheckCircle className="w-5 h-5 text-emerald-600 mr-2" />
-                  Global perspective building
-                </li>
-              </ul>
-              <div className="flex items-center text-navy-600 text-sm">
-                <Users className="w-4 h-4 mr-2" />
-                Multi-country exchanges
-              </div>
-            </div>
+            </MotionItem>
 
             {/* Leadership Certificate */}
-            <div className="bg-gradient-to-br from-navy-50 to-electric-50 rounded-lg p-8 border border-navy-200">
-              <div className="w-16 h-16 bg-navy-600 text-white rounded-full flex items-center justify-center mb-6">
-                <Award className="w-8 h-8" />
+            <MotionItem>
+              <div className="bg-gradient-to-br from-navy-50 to-electric-50 rounded-lg p-8 border border-navy-200">
+                <div className="w-16 h-16 bg-navy-600 text-white rounded-full flex items-center justify-center mb-6">
+                  <Award className="w-8 h-8" />
+                </div>
+                <h3 className="font-serif text-2xl font-bold text-navy-900 mb-4">
+                  Leadership Certificate
+                </h3>
+                <p className="text-navy-700 mb-6">
+                  Training in innovation, productivity, and client-facing skills for future legal leaders.
+                </p>
+                <ul className="space-y-2 mb-6">
+                  <li className="flex items-center text-navy-700">
+                    <CheckCircle className="w-5 h-5 text-navy-600 mr-2" />
+                    Innovation management
+                  </li>
+                  <li className="flex items-center text-navy-700">
+                    <CheckCircle className="w-5 h-5 text-navy-600 mr-2" />
+                    Client relationship skills
+                  </li>
+                  <li className="flex items-center text-navy-700">
+                    <CheckCircle className="w-5 h-5 text-navy-600 mr-2" />
+                    Team leadership
+                  </li>
+                  <li className="flex items-center text-navy-700">
+                    <CheckCircle className="w-5 h-5 text-navy-600 mr-2" />
+                    Strategic thinking
+                  </li>
+                </ul>
+                <div className="flex items-center text-navy-600 text-sm">
+                  <Award className="w-4 h-4 mr-2" />
+                  Executive-level training
+                </div>
               </div>
-              <h3 className="font-serif text-2xl font-bold text-navy-900 mb-4">
-                Leadership Certificate
-              </h3>
-              <p className="text-navy-700 mb-6">
-                Training in innovation, productivity, and client-facing skills for future legal leaders.
-              </p>
-              <ul className="space-y-2 mb-6">
-                <li className="flex items-center text-navy-700">
-                  <CheckCircle className="w-5 h-5 text-navy-600 mr-2" />
-                  Innovation management
-                </li>
-                <li className="flex items-center text-navy-700">
-                  <CheckCircle className="w-5 h-5 text-navy-600 mr-2" />
-                  Client relationship skills
-                </li>
-                <li className="flex items-center text-navy-700">
-                  <CheckCircle className="w-5 h-5 text-navy-600 mr-2" />
-                  Team leadership
-                </li>
-                <li className="flex items-center text-navy-700">
-                  <CheckCircle className="w-5 h-5 text-navy-600 mr-2" />
-                  Strategic thinking
-                </li>
-              </ul>
-              <div className="flex items-center text-navy-600 text-sm">
-                <Award className="w-4 h-4 mr-2" />
-                Executive-level training
-              </div>
-            </div>
+            </MotionItem>
           </div>
         </div>
-      </section>
+      </MotionSection>
 
       {/* Global Alumni Network */}
-      <section className="py-20 bg-gradient-to-r from-electric-50 to-navy-50">
+      <MotionSection className="py-20 bg-gradient-to-r from-electric-50 to-navy-50" staggerChildren={0.12}>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="font-serif text-3xl md:text-4xl font-bold text-navy-900 mb-4">
@@ -200,47 +209,53 @@ export default function Academy() {
           </div>
           
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            <div className="text-center p-6 rounded-lg bg-white shadow-sm">
-              <div className="w-16 h-16 bg-electric-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                <Network className="w-8 h-8 text-electric-600" />
+            <MotionItem>
+              <div className="text-center p-6 rounded-lg bg-white shadow-sm">
+                <div className="w-16 h-16 bg-electric-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <Network className="w-8 h-8 text-electric-600" />
+                </div>
+                <h3 className="font-serif text-xl font-semibold text-navy-900 mb-2">
+                  Global Network
+                </h3>
+                <p className="text-navy-700 text-sm">
+                  Connect with legal professionals across 50+ countries and build lasting relationships.
+                </p>
               </div>
-              <h3 className="font-serif text-xl font-semibold text-navy-900 mb-2">
-                Global Network
-              </h3>
-              <p className="text-navy-700 text-sm">
-                Connect with legal professionals across 50+ countries and build lasting relationships.
-              </p>
-            </div>
+            </MotionItem>
 
-            <div className="text-center p-6 rounded-lg bg-white shadow-sm">
-              <div className="w-16 h-16 bg-electric-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                <Users className="w-8 h-8 text-electric-600" />
+            <MotionItem>
+              <div className="text-center p-6 rounded-lg bg-white shadow-sm">
+                <div className="w-16 h-16 bg-electric-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <Users className="w-8 h-8 text-electric-600" />
+                </div>
+                <h3 className="font-serif text-xl font-semibold text-navy-900 mb-2">
+                  Mentorship Program
+                </h3>
+                <p className="text-navy-700 text-sm">
+                  Access to senior legal professionals for career guidance and industry insights.
+                </p>
               </div>
-              <h3 className="font-serif text-xl font-semibold text-navy-900 mb-2">
-                Mentorship Program
-              </h3>
-              <p className="text-navy-700 text-sm">
-                Access to senior legal professionals for career guidance and industry insights.
-              </p>
-            </div>
+            </MotionItem>
 
-            <div className="text-center p-6 rounded-lg bg-white shadow-sm">
-              <div className="w-16 h-16 bg-electric-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                <Briefcase className="w-8 h-8 text-electric-600" />
+            <MotionItem>
+              <div className="text-center p-6 rounded-lg bg-white shadow-sm">
+                <div className="w-16 h-16 bg-electric-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <Briefcase className="w-8 h-8 text-electric-600" />
+                </div>
+                <h3 className="font-serif text-xl font-semibold text-navy-900 mb-2">
+                  Career Opportunities
+                </h3>
+                <p className="text-navy-700 text-sm">
+                  Exclusive access to job opportunities and career advancement programs.
+                </p>
               </div>
-              <h3 className="font-serif text-xl font-semibold text-navy-900 mb-2">
-                Career Opportunities
-              </h3>
-              <p className="text-navy-700 text-sm">
-                Exclusive access to job opportunities and career advancement programs.
-              </p>
-            </div>
+            </MotionItem>
           </div>
         </div>
-      </section>
+      </MotionSection>
 
       {/* Syllabus Request */}
-      <section id="syllabus" className="py-20 bg-white">
+      <MotionSection id="syllabus" className="py-20 bg-white" variant="fadeUp">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
             <h2 className="font-serif text-3xl md:text-4xl font-bold text-navy-900 mb-6">
@@ -260,7 +275,7 @@ export default function Academy() {
             </div>
           </div>
         </div>
-      </section>
+      </MotionSection>
     </div>
   );
 }

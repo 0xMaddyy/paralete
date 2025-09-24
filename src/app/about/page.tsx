@@ -1,5 +1,6 @@
 import { CTA } from "@/components/CTA";
 import { Globe, Users, Award, Briefcase, Heart, Target, Lightbulb } from "lucide-react";
+import { MotionSection, MotionItem } from "@/components/MotionSection";
 
 export const metadata = {
   title: "About Paralete.com | Global Paralegal Recruitment & Training Leader",
@@ -10,7 +11,7 @@ export default function About() {
   return (
     <div className="bg-white">
       {/* Hero Section */}
-      <section className="relative bg-gradient-to-br from-navy-50 to-white py-20 lg:py-32">
+      <MotionSection className="relative bg-gradient-to-br from-navy-50 to-white py-20 lg:py-32" variant="fadeUp">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
             <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl font-bold text-navy-900 mb-6 leading-tight">
@@ -23,10 +24,10 @@ export default function About() {
             </p>
           </div>
         </div>
-      </section>
+      </MotionSection>
 
       {/* Our Beliefs */}
-      <section className="py-20 bg-white">
+      <MotionSection className="py-20 bg-white" staggerChildren={0.12}>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="font-serif text-3xl md:text-4xl font-bold text-navy-900 mb-4">
@@ -35,47 +36,53 @@ export default function About() {
           </div>
           
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            <div className="text-center p-6 rounded-lg bg-navy-50 hover:bg-navy-100 transition-colors">
-              <div className="w-16 h-16 bg-electric-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                <Users className="w-8 h-8 text-electric-600" />
+            <MotionItem>
+              <div className="text-center p-6 rounded-lg bg-navy-50 hover:bg-navy-100 transition-colors">
+                <div className="w-16 h-16 bg-electric-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <Users className="w-8 h-8 text-electric-600" />
+                </div>
+                <h3 className="font-serif text-xl font-semibold text-navy-900 mb-2">
+                  Strategic Assets
+                </h3>
+                <p className="text-navy-700 text-sm">
+                  Paralegals are strategic assets, not just assistants. They drive innovation and efficiency in modern law firms.
+                </p>
               </div>
-              <h3 className="font-serif text-xl font-semibold text-navy-900 mb-2">
-                Strategic Assets
-              </h3>
-              <p className="text-navy-700 text-sm">
-                Paralegals are strategic assets, not just assistants. They drive innovation and efficiency in modern law firms.
-              </p>
-            </div>
+            </MotionItem>
 
-            <div className="text-center p-6 rounded-lg bg-navy-50 hover:bg-navy-100 transition-colors">
-              <div className="w-16 h-16 bg-electric-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                <Lightbulb className="w-8 h-8 text-electric-600" />
+            <MotionItem>
+              <div className="text-center p-6 rounded-lg bg-navy-50 hover:bg-navy-100 transition-colors">
+                <div className="w-16 h-16 bg-electric-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <Lightbulb className="w-8 h-8 text-electric-600" />
+                </div>
+                <h3 className="font-serif text-xl font-semibold text-navy-900 mb-2">
+                  AI Transformation
+                </h3>
+                <p className="text-navy-700 text-sm">
+                  AI is reshaping the profession — early adopters will thrive. We prepare our candidates for this future.
+                </p>
               </div>
-              <h3 className="font-serif text-xl font-semibold text-navy-900 mb-2">
-                AI Transformation
-              </h3>
-              <p className="text-navy-700 text-sm">
-                AI is reshaping the profession — early adopters will thrive. We prepare our candidates for this future.
-              </p>
-            </div>
+            </MotionItem>
 
-            <div className="text-center p-6 rounded-lg bg-navy-50 hover:bg-navy-100 transition-colors">
-              <div className="w-16 h-16 bg-electric-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                <Award className="w-8 h-8 text-electric-600" />
+            <MotionItem>
+              <div className="text-center p-6 rounded-lg bg-navy-50 hover:bg-navy-100 transition-colors">
+                <div className="w-16 h-16 bg-electric-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <Award className="w-8 h-8 text-electric-600" />
+                </div>
+                <h3 className="font-serif text-xl font-semibold text-navy-900 mb-2">
+                  World-Class Training
+                </h3>
+                <p className="text-navy-700 text-sm">
+                  Ambitious paralegals deserve world-class training and global opportunities to reach their potential.
+                </p>
               </div>
-              <h3 className="font-serif text-xl font-semibold text-navy-900 mb-2">
-                World-Class Training
-              </h3>
-              <p className="text-navy-700 text-sm">
-                Ambitious paralegals deserve world-class training and global opportunities to reach their potential.
-              </p>
-            </div>
+            </MotionItem>
           </div>
         </div>
-      </section>
+      </MotionSection>
 
       {/* Our Mission */}
-      <section className="py-20 bg-gradient-to-r from-electric-50 to-navy-50">
+      <MotionSection className="py-20 bg-gradient-to-r from-electric-50 to-navy-50" variant="fadeUp" staggerChildren={0.1}>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="font-serif text-3xl md:text-4xl font-bold text-navy-900 mb-4">
@@ -87,47 +94,53 @@ export default function About() {
           </div>
           
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            <div className="text-center">
-              <div className="w-16 h-16 bg-electric-600 text-white rounded-full flex items-center justify-center mx-auto mb-4">
-                <Briefcase className="w-8 h-8" />
+            <MotionItem>
+              <div className="text-center">
+                <div className="w-16 h-16 bg-electric-600 text-white rounded-full flex items-center justify-center mx-auto mb-4">
+                  <Briefcase className="w-8 h-8" />
+                </div>
+                <h3 className="font-serif text-xl font-semibold text-navy-900 mb-2">
+                  Supply AI-Certified Talent
+                </h3>
+                <p className="text-navy-700 text-sm">
+                  Providing firms with rigorously vetted, AI-trained, multilingual paralegals ready to drive efficiency.
+                </p>
               </div>
-              <h3 className="font-serif text-xl font-semibold text-navy-900 mb-2">
-                Supply AI-Certified Talent
-              </h3>
-              <p className="text-navy-700 text-sm">
-                Providing firms with rigorously vetted, AI-trained, multilingual paralegals ready to drive efficiency.
-              </p>
-            </div>
+            </MotionItem>
 
-            <div className="text-center">
-              <div className="w-16 h-16 bg-electric-600 text-white rounded-full flex items-center justify-center mx-auto mb-4">
-                <Award className="w-8 h-8" />
+            <MotionItem>
+              <div className="text-center">
+                <div className="w-16 h-16 bg-electric-600 text-white rounded-full flex items-center justify-center mx-auto mb-4">
+                  <Award className="w-8 h-8" />
+                </div>
+                <h3 className="font-serif text-xl font-semibold text-navy-900 mb-2">
+                  Train Future Leaders
+                </h3>
+                <p className="text-navy-700 text-sm">
+                  Training ambitious students via Paralete Academy in partnership with global AI experts.
+                </p>
               </div>
-              <h3 className="font-serif text-xl font-semibold text-navy-900 mb-2">
-                Train Future Leaders
-              </h3>
-              <p className="text-navy-700 text-sm">
-                Training ambitious students via Paralete Academy in partnership with global AI experts.
-              </p>
-            </div>
+            </MotionItem>
 
-            <div className="text-center">
-              <div className="w-16 h-16 bg-electric-600 text-white rounded-full flex items-center justify-center mx-auto mb-4">
-                <Globe className="w-8 h-8" />
+            <MotionItem>
+              <div className="text-center">
+                <div className="w-16 h-16 bg-electric-600 text-white rounded-full flex items-center justify-center mx-auto mb-4">
+                  <Globe className="w-8 h-8" />
+                </div>
+                <h3 className="font-serif text-xl font-semibold text-navy-900 mb-2">
+                  Build Global Community
+                </h3>
+                <p className="text-navy-700 text-sm">
+                  Creating a worldwide community of future legal leaders connected through technology and innovation.
+                </p>
               </div>
-              <h3 className="font-serif text-xl font-semibold text-navy-900 mb-2">
-                Build Global Community
-              </h3>
-              <p className="text-navy-700 text-sm">
-                Creating a worldwide community of future legal leaders connected through technology and innovation.
-              </p>
-            </div>
+            </MotionItem>
           </div>
         </div>
-      </section>
+      </MotionSection>
 
       {/* Founder Section */}
-      <section className="py-20 bg-white">
+      <MotionSection className="py-20 bg-white" variant="fadeUp">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div>
@@ -170,10 +183,10 @@ export default function About() {
             </div>
           </div>
         </div>
-      </section>
+      </MotionSection>
 
       {/* Values Section */}
-      <section className="py-20 bg-navy-900 text-white">
+      <MotionSection className="py-20 bg-navy-900 text-white" variant="fade">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="font-serif text-3xl md:text-4xl font-bold mb-4">
@@ -185,47 +198,53 @@ export default function About() {
           </div>
           
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            <div className="text-center">
-              <div className="w-16 h-16 bg-electric-600 text-white rounded-full flex items-center justify-center mx-auto mb-4">
-                <Target className="w-8 h-8" />
+            <MotionItem>
+              <div className="text-center">
+                <div className="w-16 h-16 bg-electric-600 text-white rounded-full flex items-center justify-center mx-auto mb-4">
+                  <Target className="w-8 h-8" />
+                </div>
+                <h3 className="font-serif text-xl font-semibold mb-2">
+                  Excellence
+                </h3>
+                <p className="text-navy-200 text-sm">
+                  We maintain the highest standards in everything we do, from candidate vetting to training delivery.
+                </p>
               </div>
-              <h3 className="font-serif text-xl font-semibold mb-2">
-                Excellence
-              </h3>
-              <p className="text-navy-200 text-sm">
-                We maintain the highest standards in everything we do, from candidate vetting to training delivery.
-              </p>
-            </div>
+            </MotionItem>
 
-            <div className="text-center">
-              <div className="w-16 h-16 bg-electric-600 text-white rounded-full flex items-center justify-center mx-auto mb-4">
-                <Heart className="w-8 h-8" />
+            <MotionItem>
+              <div className="text-center">
+                <div className="w-16 h-16 bg-electric-600 text-white rounded-full flex items-center justify-center mx-auto mb-4">
+                  <Heart className="w-8 h-8" />
+                </div>
+                <h3 className="font-serif text-xl font-semibold mb-2">
+                  Integrity
+                </h3>
+                <p className="text-navy-200 text-sm">
+                  We operate with complete transparency and honesty in all our relationships and processes.
+                </p>
               </div>
-              <h3 className="font-serif text-xl font-semibold mb-2">
-                Integrity
-              </h3>
-              <p className="text-navy-200 text-sm">
-                We operate with complete transparency and honesty in all our relationships and processes.
-              </p>
-            </div>
+            </MotionItem>
 
-            <div className="text-center">
-              <div className="w-16 h-16 bg-electric-600 text-white rounded-full flex items-center justify-center mx-auto mb-4">
-                <Globe className="w-8 h-8" />
+            <MotionItem>
+              <div className="text-center">
+                <div className="w-16 h-16 bg-electric-600 text-white rounded-full flex items-center justify-center mx-auto mb-4">
+                  <Globe className="w-8 h-8" />
+                </div>
+                <h3 className="font-serif text-xl font-semibold mb-2">
+                  Innovation
+                </h3>
+                <p className="text-navy-200 text-sm">
+                  We embrace cutting-edge technology and forward-thinking approaches to legal recruitment.
+                </p>
               </div>
-              <h3 className="font-serif text-xl font-semibold mb-2">
-                Innovation
-              </h3>
-              <p className="text-navy-200 text-sm">
-                We embrace cutting-edge technology and forward-thinking approaches to legal recruitment.
-              </p>
-            </div>
+            </MotionItem>
           </div>
         </div>
-      </section>
+      </MotionSection>
 
       {/* CTA Section */}
-      <section className="py-20 bg-white">
+      <MotionSection className="py-20 bg-white" variant="fadeUp">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="font-serif text-3xl md:text-4xl font-bold text-navy-900 mb-6">
             Ready to Join the Future of Legal Recruitment?
@@ -246,7 +265,7 @@ export default function About() {
             </CTA>
           </div>
         </div>
-      </section>
+      </MotionSection>
     </div>
   );
 }
