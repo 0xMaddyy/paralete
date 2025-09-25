@@ -11,20 +11,28 @@ export default function Contact() {
   return (
     <div className="bg-white">
       {/* Hero Section */}
-      <MotionSection className="relative bg-gradient-to-br from-navy-50 to-white py-20 lg:py-32" variant="fadeUp">
+      <section 
+        className="relative py-20 lg:py-32" 
+        style={{
+          backgroundImage: 'linear-gradient(rgba(15, 23, 42, 0.8), rgba(15, 23, 42, 0.6)), url("https://images.unsplash.com/photo-1560472354-b33ff0c44a43?ixlib=rb-4.0.3&auto=format&fit=crop&w=2126&q=80")',
+          backgroundSize: 'cover',
+          backgroundPosition: 'center',
+          backgroundAttachment: 'fixed'
+        }}
+      >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
-            <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl font-bold text-navy-900 mb-6 leading-tight">
+            <p className="font-serif text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6 leading-tight">
               Get in 
-              <span className="text-electric-600"> Touch</span>
-            </h1>
-            <p className="text-xl text-navy-700 mb-8 max-w-4xl mx-auto leading-relaxed">
+              <span className="text-electric-400"> Touch</span>
+            </p>
+            <p className="text-xl text-gray-100 mb-8 max-w-4xl mx-auto leading-relaxed">
               Ready to transform your legal team or advance your paralegal career? 
               Contact our global team for personalized assistance and expert guidance.
             </p>
           </div>
         </div>
-      </MotionSection>
+      </section>
 
       {/* Contact Information */}
       <MotionSection className="py-20 bg-white" variant="fadeUp">

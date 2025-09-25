@@ -6,14 +6,22 @@ export default function Home() {
   return (
     <div className="bg-white">
       {/* Hero Section */}
-      <MotionSection className="relative bg-gradient-to-br from-navy-50 to-white py-20 lg:py-32" variant="fadeUp">
+      <section 
+        className="relative py-20 lg:py-32" 
+        style={{
+          backgroundImage: 'linear-gradient(rgba(15, 23, 42, 0.7), rgba(15, 23, 42, 0.5)), url("https://images.unsplash.com/photo-1504384308090-c894fdcc538d?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80")',
+          backgroundSize: 'cover',
+          backgroundPosition: 'center',
+          backgroundAttachment: 'fixed'
+        }}
+      >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
-            <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl font-bold text-navy-900 mb-6 leading-tight">
+            <p className="font-serif text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6 leading-tight">
               Cutting Edge Paralegal Recruitment — 
-              <span className="text-electric-600"> Certified, Vetted, Global</span>
-            </h1>
-            <p className="text-xl text-navy-700 mb-8 max-w-4xl mx-auto leading-relaxed">
+              <span className="text-electric-400"> Certified, Vetted, Global</span>
+            </p>
+            <p className="text-xl text-gray-100 mb-8 max-w-4xl mx-auto leading-relaxed">
               At Paralete.com, we connect ambitious, multilingual paralegals with leading international firms. 
               Our candidates are certified in the latest AI legal tools and vetted through a five-stage assessment. 
               For students and graduates, Paralete Academy provides AI training, certification, and career pathways to global opportunities.
@@ -31,7 +39,7 @@ export default function Home() {
             </div>
           </div>
         </div>
-      </MotionSection>
+      </section>
 
       {/* Why Choose Paralete */}
       <MotionSection className="py-20 bg-white" staggerChildren={0.12}>

@@ -10,15 +10,23 @@ export const metadata = {
 export default function Employers() {
 	return (
 		<div className="bg-white">
-			{/* Hero Section */}
-			<MotionSection className="relative bg-gradient-to-br from-navy-50 to-white py-20 lg:py-32" variant="fadeUp">
+		{/* Hero Section */}
+		<section 
+			className="relative py-20 lg:py-32" 
+			style={{
+				backgroundImage: 'linear-gradient(rgba(15, 23, 42, 0.8), rgba(15, 23, 42, 0.6)), url("https://images.unsplash.com/photo-1497366216548-37526070297c?ixlib=rb-4.0.3&auto=format&fit=crop&w=2069&q=80")',
+				backgroundSize: 'cover',
+				backgroundPosition: 'center',
+				backgroundAttachment: 'fixed'
+			}}
+		>
 				<div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 					<div className="text-center">
-						<h1 className="font-serif text-4xl md:text-5xl lg:text-6xl font-bold text-navy-900 mb-6 leading-tight">
-							Hire AI-Certified Paralegals — 
-							<span className="text-electric-600"> Trained, Tested, Global</span>
-						</h1>
-						<p className="text-xl text-navy-700 mb-8 max-w-4xl mx-auto leading-relaxed">
+					<p className="font-serif text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6 leading-tight">
+						Hire AI-Certified Paralegals — 
+						<span className="text-electric-400"> Trained, Tested, Global</span>
+					</p>
+					<p className="text-xl text-gray-100 mb-8 max-w-4xl mx-auto leading-relaxed">
 							The legal profession is shifting. Clients demand efficiency, law firms face rising costs, and AI is transforming workflows. 
 							Paralete.com provides a smarter model of recruitment.
 						</p>
@@ -27,7 +35,7 @@ export default function Employers() {
 						</CTA>
 					</div>
 				</div>
-			</MotionSection>
+		</section>
 
 			{/* What We Offer */}
 			<MotionSection className="py-20 bg-white" staggerChildren={0.12}>
