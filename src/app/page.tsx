@@ -9,7 +9,7 @@ export default function Home() {
       <section 
         className="relative py-20 lg:py-32" 
         style={{
-          backgroundImage: 'linear-gradient(rgba(15, 23, 42, 0.7), rgba(15, 23, 42, 0.5)), url("/assets/images/view-london-skyline-by-night_268835-1398.jpg")',
+          backgroundImage: 'linear-gradient(rgba(15, 23, 42, 0.7), rgba(15, 23, 42, 0.5)), url("/assets/images/eyq6yfzv1ejhxnx5nrth.avif")',
           backgroundSize: 'cover',
           backgroundPosition: 'center',
           backgroundAttachment: 'fixed'
