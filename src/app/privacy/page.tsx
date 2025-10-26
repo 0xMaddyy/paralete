@@ -23,7 +23,7 @@ export default function PrivacyPage() {
               1. Introduction
             </h2>
             <p className="mb-4">
-              Paralete International ("we," "our," or "us") is committed to protecting your privacy and personal information. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our website, services, and applications.
+              Paralete International (&quot;we,&quot; &quot;our,&quot; or &quot;us&quot;) is committed to protecting your privacy and personal information. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our website, services, and applications.
             </p>
             <p className="mb-4">
               By using our services, you consent to the data practices described in this Privacy Policy.
@@ -232,7 +232,7 @@ export default function PrivacyPage() {
 
           <section className="mb-8">
             <h2 className="font-serif text-2xl font-semibold text-navy-900 mb-4">
-              10. Children's Privacy
+              10. Children&apos;s Privacy
             </h2>
             <p className="mb-4">
               Our services are not intended for children under 16 years of age. We do not knowingly collect personal information from children under 16. If we become aware that we have collected personal information from a child under 16, we will take steps to delete such information.

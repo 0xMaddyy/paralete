@@ -1,5 +1,5 @@
 import { CTA } from "@/components/CTA";
-import { Globe, Zap, Users, Award, BookOpen, Briefcase, Bot } from "lucide-react";
+import { Globe, Zap, Users, Award, BookOpen, Briefcase } from "lucide-react";
 import { MotionSection, MotionItem } from "@/components/MotionSection";
 
 export const metadata = {
