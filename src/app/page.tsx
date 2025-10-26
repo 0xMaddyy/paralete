@@ -60,7 +60,7 @@ export default function Home() {
                   Rigorous Vetting
                 </h3>
                 <p className="text-navy-700 text-sm mt-auto">
-                  Only 15% of applicants pass our legal aptitude, AI skills, and case review assessments.
+                  Rigorous filtering of applications to select only the most qualified candidates through legal aptitude, AI skills, and case review assessments.
                 </p>
               </div>
             </MotionItem>
@@ -141,9 +141,9 @@ export default function Home() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
             <MotionItem>
               <div>
-                <div className="text-4xl font-bold text-electric-600 mb-2">15%</div>
-                <div className="text-navy-700 font-medium">Pass Rate</div>
-                <div className="text-navy-600 text-sm">Rigorous vetting process</div>
+                <div className="text-4xl font-bold text-electric-600 mb-2">Rigorous</div>
+                <div className="text-navy-700 font-medium">Filtering Process</div>
+                <div className="text-navy-600 text-sm">Quality candidate selection</div>
               </div>
             </MotionItem>
             <MotionItem>

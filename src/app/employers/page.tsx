@@ -14,7 +14,7 @@ export default function Employers() {
 		<section 
 			className="relative py-20 lg:py-32" 
 			style={{
-				backgroundImage: 'linear-gradient(rgba(15, 23, 42, 0.8), rgba(15, 23, 42, 0.6)), url("/assets/images/photo-1497366216548-37526070297c.avif")',
+				backgroundImage: 'linear-gradient(rgba(15, 23, 42, 0.6), rgba(15, 23, 42, 0.4)), url("/assets/images/photo-1497366216548-37526070297c.avif")',
 				backgroundSize: 'cover',
 				backgroundPosition: 'center',
 				backgroundAttachment: 'fixed'
@@ -30,7 +30,7 @@ export default function Employers() {
 							The legal profession is shifting. Clients demand efficiency, law firms face rising costs, and AI is transforming workflows. 
 							Paralete.com provides a smarter model of recruitment.
 						</p>
-						<CTA href="#contact" variant="primary" size="lg" showArrow>
+						<CTA href="/contact" variant="primary" size="lg" showArrow>
 							Submit a Vacancy Today
 						</CTA>
 					</div>
@@ -142,7 +142,7 @@ export default function Employers() {
 									Receive Curated Shortlist
 								</h3>
 								<p className="text-navy-700 text-sm">
-									We present 3-5 pre-vetted candidates matching your criteria.
+									We present carefully selected candidates matching your criteria.
 								</p>
 							</div>
 						</MotionItem>

@@ -1,5 +1,5 @@
 import { CTA } from "@/components/CTA";
-import { Globe, Zap, Users, Award, BookOpen, Briefcase } from "lucide-react";
+import { Globe, Zap, Users, Award, BookOpen, Briefcase, Bot } from "lucide-react";
 import { MotionSection, MotionItem } from "@/components/MotionSection";
 
 export const metadata = {
@@ -30,7 +30,7 @@ export default function Paralegals() {
               Paralete.com helps ambitious paralegals become tomorrow&apos;s leaders. We provide training, 
               career coaching, and exclusive placements with international firms.
             </p>
-            <CTA href="#contact" variant="primary" size="lg" showArrow>
+            <CTA href="/contact" variant="primary" size="lg" showArrow>
               Submit Your CV Today
             </CTA>
           </div>
@@ -142,7 +142,7 @@ export default function Paralegals() {
                   Receive Career Coaching
                 </h3>
                 <p className="text-navy-700 text-sm">
-                  Get personalized guidance on CV optimization and interview skills.
+                  Get personalised guidance on CV optimisation and interview skills.
                 </p>
               </div>
             </MotionItem>

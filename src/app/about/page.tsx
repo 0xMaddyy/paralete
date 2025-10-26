@@ -153,12 +153,12 @@ export default function About() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div>
               <h2 className="font-serif text-3xl md:text-4xl font-bold text-navy-900 mb-6">
-                Meet Our Founder
+                Our Founder
               </h2>
               <div className="space-y-4 text-navy-700">
                 <p>
                   Founded by UK lawyer <strong>Gurvir Birang</strong> with 25+ years&apos; legal experience, 
-                  Paralete.com understands first-hand how AI and globalization are reshaping legal services.
+                  Paralete.com understands first-hand how AI and globalisation are reshaping legal services.
                 </p>
                 <p>
                   Gurvir&apos;s vision combines deep legal expertise with cutting-edge technology, creating 

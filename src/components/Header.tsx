@@ -41,13 +41,13 @@ export const Header: React.FC = () => {
           {/* CTA Buttons */}
           <div className="hidden md:flex items-center space-x-4">
             <Link
-              href="/paralegals"
+              href="/contact"
               className="text-navy-700 hover:text-electric-600 px-3 py-2 text-sm font-medium transition-colors duration-200"
             >
               Submit CV
             </Link>
             <Link
-              href="/employers"
+              href="/contact"
               className="bg-electric-600 hover:bg-electric-700 text-white px-4 py-2 rounded-md text-sm font-medium transition-colors duration-200"
             >
               Hire Talent
@@ -81,14 +81,14 @@ export const Header: React.FC = () => {
               ))}
               <div className="pt-4 space-y-2">
                 <Link
-                  href="/paralegals"
+                  href="/contact"
                   className="text-navy-700 hover:text-electric-600 block px-3 py-2 text-base font-medium"
                   onClick={() => setIsMenuOpen(false)}
                 >
                   Submit CV
                 </Link>
                 <Link
-                  href="/employers"
+                  href="/contact"
                   className="bg-electric-600 hover:bg-electric-700 text-white block px-3 py-2 rounded-md text-base font-medium mx-3"
                   onClick={() => setIsMenuOpen(false)}
                 >

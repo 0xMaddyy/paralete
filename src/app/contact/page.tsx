@@ -86,7 +86,7 @@ export default function Contact() {
                 
                 <div>
                   <label htmlFor="company" className="block text-sm font-medium text-navy-700 mb-2">
-                    Company/Organization
+                    Company/Organisation
                   </label>
                   <input
                     type="text"
@@ -113,6 +113,61 @@ export default function Contact() {
                     <option value="partnership">I&apos;m interested in partnership opportunities</option>
                     <option value="other">Other</option>
                   </select>
+                </div>
+
+                <div>
+                  <label htmlFor="subjectArea" className="block text-sm font-medium text-navy-700 mb-2">
+                    Subject Area
+                  </label>
+                  <select
+                    id="subjectArea"
+                    name="subjectArea"
+                    className="w-full px-4 py-3 border border-navy-300 rounded-md focus:ring-electric-500 focus:border-electric-500 text-navy-900"
+                  >
+                    <option value="">Select your area of expertise</option>
+                    <option value="corporate">Corporate Law</option>
+                    <option value="litigation">Litigation</option>
+                    <option value="real-estate">Real Estate</option>
+                    <option value="intellectual-property">Intellectual Property</option>
+                    <option value="employment">Employment Law</option>
+                    <option value="family">Family Law</option>
+                    <option value="criminal">Criminal Law</option>
+                    <option value="immigration">Immigration Law</option>
+                    <option value="tax">Tax Law</option>
+                    <option value="other">Other</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label htmlFor="experience" className="block text-sm font-medium text-navy-700 mb-2">
+                    Years of Experience
+                  </label>
+                  <select
+                    id="experience"
+                    name="experience"
+                    className="w-full px-4 py-3 border border-navy-300 rounded-md focus:ring-electric-500 focus:border-electric-500 text-navy-900"
+                  >
+                    <option value="">Select your experience level</option>
+                    <option value="0-1">0-1 years</option>
+                    <option value="2-3">2-3 years</option>
+                    <option value="4-5">4-5 years</option>
+                    <option value="6-10">6-10 years</option>
+                    <option value="10+">10+ years</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label htmlFor="cv" className="block text-sm font-medium text-navy-700 mb-2">
+                    Upload CV (Optional)
+                  </label>
+                  <input
+                    type="file"
+                    id="cv"
+                    name="cv"
+                    accept=".pdf,.doc,.docx"
+                    className="w-full px-4 py-3 border border-navy-300 rounded-md focus:ring-electric-500 focus:border-electric-500 text-navy-900 file:mr-4 file:py-2 file:px-4 file:rounded-md file:border-0 file:text-sm file:font-medium file:bg-electric-50 file:text-electric-700 hover:file:bg-electric-100"
+                  />
+                  <p className="text-navy-500 text-sm mt-1">Accepted formats: PDF, DOC, DOCX (Max 10MB)</p>
                 </div>
                 
                 <div>
@@ -162,7 +217,7 @@ export default function Contact() {
                     <h3 className="font-serif text-lg font-semibold text-navy-900 mb-1">
                       Call Us
                     </h3>
-                    <p className="text-navy-700 mb-1">+44 20 7123 4567</p>
+                    <p className="text-navy-700 mb-1">+44 7782 264564</p>
                     <p className="text-navy-600 text-sm">Mon-Fri, 9AM-6PM GMT</p>
                   </div>
                 </div>
@@ -215,6 +270,23 @@ export default function Contact() {
                   </CTA>
                   <CTA href="/academy" variant="outline" size="sm">
                     Academy Programs
+                  </CTA>
+                </div>
+              </div>
+
+              <div className="mt-8 p-6 bg-electric-50 rounded-lg">
+                <p className="font-serif text-lg font-semibold text-navy-900 mb-3">
+                  Send Us a Message Directly
+                </p>
+                <p className="text-navy-700 text-sm mb-4">
+                  Prefer to send a quick message? Use the form on the left or contact us directly.
+                </p>
+                <div className="space-y-2">
+                  <CTA href="mailto:info@paralete.com" variant="primary" size="sm">
+                    Email Us Now
+                  </CTA>
+                  <CTA href="tel:+447782264564" variant="outline" size="sm">
+                    Call +44 7782 264564
                   </CTA>
                 </div>
               </div>
